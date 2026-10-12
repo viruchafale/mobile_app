@@ -1,0 +1,19 @@
+{
+  "name": "gridlock",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GridLock: Spatio-Temporal Traffic Mobility Predictor for Delhi NCR",
+  "scripts": {
+    "server:dev": "npm --prefix apps/server run dev",
+    "server:build": "npm --prefix apps/server run build",
+    "server:start": "npm --prefix apps/server run start",
+    "server:test": "npm --prefix apps/server run test",
+    "mobile:start": "npm --prefix apps/mobile run start",
+    "mobile:android": "npm --prefix apps/mobile run android",
+    "ml:generate": "python3 ml/src/generate_dataset.py",
+    "ml:train": "python3 ml/src/train.py",
+    "ml:predict": "python3 ml/src/predict.py",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down"
+  }
+}
