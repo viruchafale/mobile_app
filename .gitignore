@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Expo / React Native
+apps/mobile/.expo/
+apps/mobile/dist/
+apps/mobile/web-build/
+apps/mobile/*.jks
+apps/mobile/*.p8
+apps/mobile/*.p12
+apps/mobile/*.key
+apps/mobile/*.mobileprovision
+apps/mobile/*.orig.*
+apps/mobile/android/
+apps/mobile/ios/
+
+# Backend build & local DB
+apps/server/dist/
+apps/server/data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+apps/server/.env
+apps/mobile/.env
+
+# Python / ML
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+ml/data/*.csv
+!ml/data/.gitkeep
+
+# OS & Logs
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
