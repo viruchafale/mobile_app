@@ -1,0 +1,23 @@
+services:
+  postgres:
+    image: postgis/postgis:16-3.4-alpine
+    container_name: gridlock-postgis
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-gridlock}
+      POSTGRES_USER: ${POSTGRES_USER:-gridlock}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-gridlock_dev_password}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - gridlock_pgdata:/var/lib/postgresql/data
+      - ./database/migrations/001_init_postgis.sql:/docker-entrypoint-initdb.d/01_init_postgis.sql:ro
+      - ./database/seeds/001_delhi_ncr_seed.sql:/docker-entrypoint-initdb.d/02_seed.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-gridlock} -d ${POSTGRES_DB:-gridlock}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  gridlock_pgdata:
