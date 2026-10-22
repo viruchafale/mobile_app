@@ -1,0 +1,82 @@
+{
+  "model_name": "gridlock_delhi_ncr_xgb",
+  "version": "1.0.0",
+  "algorithm": "XGBoost (XGBRegressor + XGBClassifier)",
+  "trained_at": "2026-11-25T10:10:14.606566+00:00",
+  "training_data_source": "synthetic_simulation",
+  "is_synthetic_training": true,
+  "split_strategy": "Chronological 80/19 split (no future leakage)",
+  "dataset_rows_total": 36000,
+  "train_rows": 28800,
+  "test_rows": 7200,
+  "train_window": [
+    "2026-09-11 00:00:00",
+    "2026-11-09 23:00:00"
+  ],
+  "test_window": [
+    "2026-11-10 00:00:00",
+    "2026-11-24 23:00:00"
+  ],
+  "feature_names": [
+    "latitude",
+    "longitude",
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "month",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "is_peak_hour",
+    "road_type_encoded",
+    "lanes",
+    "speed_limit_kmh",
+    "weather_severity",
+    "has_incident",
+    "dist_from_cp_km",
+    "historical_avg_speed",
+    "historical_congestion_score"
+  ],
+  "feature_importances": {
+    "is_peak_hour": 0.7237,
+    "historical_congestion_score": 0.1738,
+    "hour": 0.0394,
+    "has_incident": 0.0205,
+    "speed_limit_kmh": 0.0152,
+    "historical_avg_speed": 0.0072,
+    "hour_cos": 0.0069,
+    "hour_sin": 0.0053,
+    "road_type_encoded": 0.0026,
+    "day_of_week": 0.0018,
+    "weather_severity": 0.0009,
+    "lanes": 0.0007,
+    "month": 0.0004,
+    "latitude": 0.0003,
+    "is_weekend": 0.0003,
+    "dist_from_cp_km": 0.0003,
+    "longitude": 0.0003,
+    "dow_cos": 0.0002,
+    "dow_sin": 0.0002
+  },
+  "evaluation_metrics": {
+    "congestion_score_regression": {
+      "mae": 4.1366,
+      "rmse": 5.1573,
+      "r2": 0.9546
+    },
+    "speed_regression": {
+      "mae": 2.4464,
+      "rmse": 3.0903,
+      "r2": 0.952
+    },
+    "category_classification": {
+      "accuracy": 0.8911,
+      "precision_weighted": 0.8917,
+      "recall_weighted": 0.8911,
+      "f1_weighted": 0.8913,
+      "f1_macro": 0.8534
+    }
+  },
+  "note": "Evaluated on held-out chronological split of synthetic Delhi NCR simulation data. Do not treat synthetic metrics as real-world field accuracy until trained on observed Delhi traffic feeds."
+}
