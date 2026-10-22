@@ -1,0 +1,4080 @@
+{
+  "imputation_stats": {
+    "hour_median": 11.5,
+    "dow_median": 3.0,
+    "month_median": 10.0,
+    "lanes_median": 6.0,
+    "speed_limit_median": 60.0,
+    "weather_median": 0.121,
+    "road_type_mode": "expressway"
+  },
+  "historical_lookup": {
+    "global_avg_speed": 44.41,
+    "global_avg_score": 36.57,
+    "by_segment_hour_weekend": {
+      "DEL-AIIMS-04|0|0": {
+        "avg_speed": 53.39,
+        "avg_score": 9.14
+      },
+      "DEL-AIIMS-04|0|1": {
+        "avg_speed": 53.42,
+        "avg_score": 9.08
+      },
+      "DEL-AIIMS-04|1|0": {
+        "avg_speed": 53.21,
+        "avg_score": 11.93
+      },
+      "DEL-AIIMS-04|1|1": {
+        "avg_speed": 53.94,
+        "avg_score": 10.34
+      },
+      "DEL-AIIMS-04|2|0": {
+        "avg_speed": 51.8,
+        "avg_score": 13.68
+      },
+      "DEL-AIIMS-04|2|1": {
+        "avg_speed": 53.12,
+        "avg_score": 10.57
+      },
+      "DEL-AIIMS-04|3|0": {
+        "avg_speed": 51.1,
+        "avg_score": 14.23
+      },
+      "DEL-AIIMS-04|3|1": {
+        "avg_speed": 52.64,
+        "avg_score": 12.4
+      },
+      "DEL-AIIMS-04|4|0": {
+        "avg_speed": 52.31,
+        "avg_score": 12.74
+      },
+      "DEL-AIIMS-04|4|1": {
+        "avg_speed": 52.93,
+        "avg_score": 9.63
+      },
+      "DEL-AIIMS-04|5|0": {
+        "avg_speed": 52.31,
+        "avg_score": 12.59
+      },
+      "DEL-AIIMS-04|5|1": {
+        "avg_speed": 53.5,
+        "avg_score": 10.26
+      },
+      "DEL-AIIMS-04|6|0": {
+        "avg_speed": 51.33,
+        "avg_score": 15.5
+      },
+      "DEL-AIIMS-04|6|1": {
+        "avg_speed": 52.62,
+        "avg_score": 10.04
+      },
+      "DEL-AIIMS-04|7|0": {
+        "avg_speed": 45.98,
+        "avg_score": 28.63
+      },
+      "DEL-AIIMS-04|7|1": {
+        "avg_speed": 53.26,
+        "avg_score": 10.26
+      },
+      "DEL-AIIMS-04|8|0": {
+        "avg_speed": 36.1,
+        "avg_score": 50.77
+      },
+      "DEL-AIIMS-04|8|1": {
+        "avg_speed": 52.81,
+        "avg_score": 13.38
+      },
+      "DEL-AIIMS-04|9|0": {
+        "avg_speed": 24.5,
+        "avg_score": 75.23
+      },
+      "DEL-AIIMS-04|9|1": {
+        "avg_speed": 49.81,
+        "avg_score": 18.11
+      },
+      "DEL-AIIMS-04|10|0": {
+        "avg_speed": 25.23,
+        "avg_score": 74.72
+      },
+      "DEL-AIIMS-04|10|1": {
+        "avg_speed": 47.03,
+        "avg_score": 25.76
+      },
+      "DEL-AIIMS-04|11|0": {
+        "avg_speed": 35.87,
+        "avg_score": 52.07
+      },
+      "DEL-AIIMS-04|11|1": {
+        "avg_speed": 42.64,
+        "avg_score": 35.53
+      },
+      "DEL-AIIMS-04|12|0": {
+        "avg_speed": 41.73,
+        "avg_score": 38.39
+      },
+      "DEL-AIIMS-04|12|1": {
+        "avg_speed": 39.06,
+        "avg_score": 46.16
+      },
+      "DEL-AIIMS-04|13|0": {
+        "avg_speed": 39.89,
+        "avg_score": 42.98
+      },
+      "DEL-AIIMS-04|13|1": {
+        "avg_speed": 31.4,
+        "avg_score": 59.66
+      },
+      "DEL-AIIMS-04|14|0": {
+        "avg_speed": 40.06,
+        "avg_score": 41.39
+      },
+      "DEL-AIIMS-04|14|1": {
+        "avg_speed": 31.74,
+        "avg_score": 61.03
+      },
+      "DEL-AIIMS-04|15|0": {
+        "avg_speed": 41.61,
+        "avg_score": 38.32
+      },
+      "DEL-AIIMS-04|15|1": {
+        "avg_speed": 33.92,
+        "avg_score": 54.31
+      },
+      "DEL-AIIMS-04|16|0": {
+        "avg_speed": 43.89,
+        "avg_score": 33.65
+      },
+      "DEL-AIIMS-04|16|1": {
+        "avg_speed": 36.61,
+        "avg_score": 50.15
+      },
+      "DEL-AIIMS-04|17|0": {
+        "avg_speed": 33.76,
+        "avg_score": 57.23
+      },
+      "DEL-AIIMS-04|17|1": {
+        "avg_speed": 38.01,
+        "avg_score": 46.32
+      },
+      "DEL-AIIMS-04|18|0": {
+        "avg_speed": 21.31,
+        "avg_score": 82.02
+      },
+      "DEL-AIIMS-04|18|1": {
+        "avg_speed": 29.15,
+        "avg_score": 64.41
+      },
+      "DEL-AIIMS-04|19|0": {
+        "avg_speed": 18.87,
+        "avg_score": 86.84
+      },
+      "DEL-AIIMS-04|19|1": {
+        "avg_speed": 24.85,
+        "avg_score": 74.91
+      },
+      "DEL-AIIMS-04|20|0": {
+        "avg_speed": 28.59,
+        "avg_score": 66.69
+      },
+      "DEL-AIIMS-04|20|1": {
+        "avg_speed": 27.65,
+        "avg_score": 68.46
+      },
+      "DEL-AIIMS-04|21|0": {
+        "avg_speed": 39.54,
+        "avg_score": 44.1
+      },
+      "DEL-AIIMS-04|21|1": {
+        "avg_speed": 37.49,
+        "avg_score": 49.48
+      },
+      "DEL-AIIMS-04|22|0": {
+        "avg_speed": 47.57,
+        "avg_score": 25.33
+      },
+      "DEL-AIIMS-04|22|1": {
+        "avg_speed": 43.49,
+        "avg_score": 34.41
+      },
+      "DEL-AIIMS-04|23|0": {
+        "avg_speed": 50.9,
+        "avg_score": 15.57
+      },
+      "DEL-AIIMS-04|23|1": {
+        "avg_speed": 50.33,
+        "avg_score": 19.67
+      },
+      "DEL-AK-12|0|0": {
+        "avg_speed": 62.69,
+        "avg_score": 9.16
+      },
+      "DEL-AK-12|0|1": {
+        "avg_speed": 62.05,
+        "avg_score": 10.35
+      },
+      "DEL-AK-12|1|0": {
+        "avg_speed": 61.61,
+        "avg_score": 9.93
+      },
+      "DEL-AK-12|1|1": {
+        "avg_speed": 60.44,
+        "avg_score": 11.98
+      },
+      "DEL-AK-12|2|0": {
+        "avg_speed": 61.47,
+        "avg_score": 10.78
+      },
+      "DEL-AK-12|2|1": {
+        "avg_speed": 61.78,
+        "avg_score": 11.24
+      },
+      "DEL-AK-12|3|0": {
+        "avg_speed": 61.39,
+        "avg_score": 11.23
+      },
+      "DEL-AK-12|3|1": {
+        "avg_speed": 62.92,
+        "avg_score": 10.38
+      },
+      "DEL-AK-12|4|0": {
+        "avg_speed": 61.49,
+        "avg_score": 10.79
+      },
+      "DEL-AK-12|4|1": {
+        "avg_speed": 62.17,
+        "avg_score": 11.07
+      },
+      "DEL-AK-12|5|0": {
+        "avg_speed": 62.17,
+        "avg_score": 9.13
+      },
+      "DEL-AK-12|5|1": {
+        "avg_speed": 62.64,
+        "avg_score": 9.1
+      },
+      "DEL-AK-12|6|0": {
+        "avg_speed": 60.76,
+        "avg_score": 14.62
+      },
+      "DEL-AK-12|6|1": {
+        "avg_speed": 61.85,
+        "avg_score": 9.82
+      },
+      "DEL-AK-12|7|0": {
+        "avg_speed": 56.44,
+        "avg_score": 23.3
+      },
+      "DEL-AK-12|7|1": {
+        "avg_speed": 62.29,
+        "avg_score": 9.38
+      },
+      "DEL-AK-12|8|0": {
+        "avg_speed": 46.51,
+        "avg_score": 42.42
+      },
+      "DEL-AK-12|8|1": {
+        "avg_speed": 62.42,
+        "avg_score": 9.66
+      },
+      "DEL-AK-12|9|0": {
+        "avg_speed": 36.24,
+        "avg_score": 62.56
+      },
+      "DEL-AK-12|9|1": {
+        "avg_speed": 59.59,
+        "avg_score": 15.27
+      },
+      "DEL-AK-12|10|0": {
+        "avg_speed": 34.24,
+        "avg_score": 65.46
+      },
+      "DEL-AK-12|10|1": {
+        "avg_speed": 55.75,
+        "avg_score": 23.75
+      },
+      "DEL-AK-12|11|0": {
+        "avg_speed": 45.34,
+        "avg_score": 44.26
+      },
+      "DEL-AK-12|11|1": {
+        "avg_speed": 53.0,
+        "avg_score": 31.27
+      },
+      "DEL-AK-12|12|0": {
+        "avg_speed": 51.32,
+        "avg_score": 33.69
+      },
+      "DEL-AK-12|12|1": {
+        "avg_speed": 47.07,
+        "avg_score": 41.43
+      },
+      "DEL-AK-12|13|0": {
+        "avg_speed": 49.68,
+        "avg_score": 36.56
+      },
+      "DEL-AK-12|13|1": {
+        "avg_speed": 45.38,
+        "avg_score": 46.03
+      },
+      "DEL-AK-12|14|0": {
+        "avg_speed": 48.2,
+        "avg_score": 38.98
+      },
+      "DEL-AK-12|14|1": {
+        "avg_speed": 41.64,
+        "avg_score": 50.26
+      },
+      "DEL-AK-12|15|0": {
+        "avg_speed": 51.37,
+        "avg_score": 33.68
+      },
+      "DEL-AK-12|15|1": {
+        "avg_speed": 42.21,
+        "avg_score": 52.25
+      },
+      "DEL-AK-12|16|0": {
+        "avg_speed": 53.0,
+        "avg_score": 30.43
+      },
+      "DEL-AK-12|16|1": {
+        "avg_speed": 47.93,
+        "avg_score": 40.95
+      },
+      "DEL-AK-12|17|0": {
+        "avg_speed": 42.3,
+        "avg_score": 51.31
+      },
+      "DEL-AK-12|17|1": {
+        "avg_speed": 48.97,
+        "avg_score": 37.03
+      },
+      "DEL-AK-12|18|0": {
+        "avg_speed": 32.73,
+        "avg_score": 67.15
+      },
+      "DEL-AK-12|18|1": {
+        "avg_speed": 39.43,
+        "avg_score": 56.04
+      },
+      "DEL-AK-12|19|0": {
+        "avg_speed": 31.24,
+        "avg_score": 71.88
+      },
+      "DEL-AK-12|19|1": {
+        "avg_speed": 36.48,
+        "avg_score": 61.93
+      },
+      "DEL-AK-12|20|0": {
+        "avg_speed": 38.03,
+        "avg_score": 58.89
+      },
+      "DEL-AK-12|20|1": {
+        "avg_speed": 35.19,
+        "avg_score": 63.56
+      },
+      "DEL-AK-12|21|0": {
+        "avg_speed": 49.0,
+        "avg_score": 38.43
+      },
+      "DEL-AK-12|21|1": {
+        "avg_speed": 45.83,
+        "avg_score": 43.77
+      },
+      "DEL-AK-12|22|0": {
+        "avg_speed": 56.37,
+        "avg_score": 21.82
+      },
+      "DEL-AK-12|22|1": {
+        "avg_speed": 54.69,
+        "avg_score": 27.09
+      },
+      "DEL-AK-12|23|0": {
+        "avg_speed": 60.28,
+        "avg_score": 13.32
+      },
+      "DEL-AK-12|23|1": {
+        "avg_speed": 57.56,
+        "avg_score": 18.27
+      },
+      "DEL-ASH-05|0|0": {
+        "avg_speed": 52.26,
+        "avg_score": 14.09
+      },
+      "DEL-ASH-05|0|1": {
+        "avg_speed": 51.88,
+        "avg_score": 12.07
+      },
+      "DEL-ASH-05|1|0": {
+        "avg_speed": 52.18,
+        "avg_score": 12.39
+      },
+      "DEL-ASH-05|1|1": {
+        "avg_speed": 52.57,
+        "avg_score": 10.51
+      },
+      "DEL-ASH-05|2|0": {
+        "avg_speed": 52.58,
+        "avg_score": 12.2
+      },
+      "DEL-ASH-05|2|1": {
+        "avg_speed": 52.91,
+        "avg_score": 11.76
+      },
+      "DEL-ASH-05|3|0": {
+        "avg_speed": 52.0,
+        "avg_score": 13.82
+      },
+      "DEL-ASH-05|3|1": {
+        "avg_speed": 53.5,
+        "avg_score": 9.4
+      },
+      "DEL-ASH-05|4|0": {
+        "avg_speed": 51.87,
+        "avg_score": 12.36
+      },
+      "DEL-ASH-05|4|1": {
+        "avg_speed": 54.35,
+        "avg_score": 11.81
+      },
+      "DEL-ASH-05|5|0": {
+        "avg_speed": 52.14,
+        "avg_score": 12.72
+      },
+      "DEL-ASH-05|5|1": {
+        "avg_speed": 52.85,
+        "avg_score": 10.55
+      },
+      "DEL-ASH-05|6|0": {
+        "avg_speed": 51.03,
+        "avg_score": 15.94
+      },
+      "DEL-ASH-05|6|1": {
+        "avg_speed": 51.72,
+        "avg_score": 12.42
+      },
+      "DEL-ASH-05|7|0": {
+        "avg_speed": 44.75,
+        "avg_score": 29.91
+      },
+      "DEL-ASH-05|7|1": {
+        "avg_speed": 52.95,
+        "avg_score": 10.44
+      },
+      "DEL-ASH-05|8|0": {
+        "avg_speed": 33.31,
+        "avg_score": 56.46
+      },
+      "DEL-ASH-05|8|1": {
+        "avg_speed": 52.18,
+        "avg_score": 14.18
+      },
+      "DEL-ASH-05|9|0": {
+        "avg_speed": 20.38,
+        "avg_score": 84.25
+      },
+      "DEL-ASH-05|9|1": {
+        "avg_speed": 48.81,
+        "avg_score": 21.11
+      },
+      "DEL-ASH-05|10|0": {
+        "avg_speed": 19.86,
+        "avg_score": 86.44
+      },
+      "DEL-ASH-05|10|1": {
+        "avg_speed": 45.74,
+        "avg_score": 29.29
+      },
+      "DEL-ASH-05|11|0": {
+        "avg_speed": 33.23,
+        "avg_score": 57.03
+      },
+      "DEL-ASH-05|11|1": {
+        "avg_speed": 41.19,
+        "avg_score": 39.07
+      },
+      "DEL-ASH-05|12|0": {
+        "avg_speed": 39.98,
+        "avg_score": 42.91
+      },
+      "DEL-ASH-05|12|1": {
+        "avg_speed": 35.51,
+        "avg_score": 53.81
+      },
+      "DEL-ASH-05|13|0": {
+        "avg_speed": 37.84,
+        "avg_score": 47.26
+      },
+      "DEL-ASH-05|13|1": {
+        "avg_speed": 30.32,
+        "avg_score": 63.28
+      },
+      "DEL-ASH-05|14|0": {
+        "avg_speed": 36.36,
+        "avg_score": 49.61
+      },
+      "DEL-ASH-05|14|1": {
+        "avg_speed": 28.36,
+        "avg_score": 67.6
+      },
+      "DEL-ASH-05|15|0": {
+        "avg_speed": 40.3,
+        "avg_score": 41.81
+      },
+      "DEL-ASH-05|15|1": {
+        "avg_speed": 27.85,
+        "avg_score": 66.74
+      },
+      "DEL-ASH-05|16|0": {
+        "avg_speed": 41.4,
+        "avg_score": 38.34
+      },
+      "DEL-ASH-05|16|1": {
+        "avg_speed": 34.48,
+        "avg_score": 54.22
+      },
+      "DEL-ASH-05|17|0": {
+        "avg_speed": 29.17,
+        "avg_score": 65.57
+      },
+      "DEL-ASH-05|17|1": {
+        "avg_speed": 36.29,
+        "avg_score": 49.46
+      },
+      "DEL-ASH-05|18|0": {
+        "avg_speed": 16.98,
+        "avg_score": 90.83
+      },
+      "DEL-ASH-05|18|1": {
+        "avg_speed": 27.65,
+        "avg_score": 69.89
+      },
+      "DEL-ASH-05|19|0": {
+        "avg_speed": 15.3,
+        "avg_score": 93.98
+      },
+      "DEL-ASH-05|19|1": {
+        "avg_speed": 19.89,
+        "avg_score": 84.71
+      },
+      "DEL-ASH-05|20|0": {
+        "avg_speed": 23.93,
+        "avg_score": 76.62
+      },
+      "DEL-ASH-05|20|1": {
+        "avg_speed": 24.27,
+        "avg_score": 76.97
+      },
+      "DEL-ASH-05|21|0": {
+        "avg_speed": 37.34,
+        "avg_score": 48.3
+      },
+      "DEL-ASH-05|21|1": {
+        "avg_speed": 32.92,
+        "avg_score": 59.5
+      },
+      "DEL-ASH-05|22|0": {
+        "avg_speed": 46.25,
+        "avg_score": 27.24
+      },
+      "DEL-ASH-05|22|1": {
+        "avg_speed": 40.77,
+        "avg_score": 39.37
+      },
+      "DEL-ASH-05|23|0": {
+        "avg_speed": 50.76,
+        "avg_score": 17.01
+      },
+      "DEL-ASH-05|23|1": {
+        "avg_speed": 47.55,
+        "avg_score": 24.6
+      },
+      "DEL-AV-07|0|0": {
+        "avg_speed": 42.95,
+        "avg_score": 13.3
+      },
+      "DEL-AV-07|0|1": {
+        "avg_speed": 44.42,
+        "avg_score": 9.2
+      },
+      "DEL-AV-07|1|0": {
+        "avg_speed": 43.48,
+        "avg_score": 12.79
+      },
+      "DEL-AV-07|1|1": {
+        "avg_speed": 43.13,
+        "avg_score": 12.62
+      },
+      "DEL-AV-07|2|0": {
+        "avg_speed": 42.91,
+        "avg_score": 12.83
+      },
+      "DEL-AV-07|2|1": {
+        "avg_speed": 44.42,
+        "avg_score": 8.82
+      },
+      "DEL-AV-07|3|0": {
+        "avg_speed": 43.48,
+        "avg_score": 11.94
+      },
+      "DEL-AV-07|3|1": {
+        "avg_speed": 44.86,
+        "avg_score": 7.71
+      },
+      "DEL-AV-07|4|0": {
+        "avg_speed": 43.27,
+        "avg_score": 13.47
+      },
+      "DEL-AV-07|4|1": {
+        "avg_speed": 43.96,
+        "avg_score": 9.82
+      },
+      "DEL-AV-07|5|0": {
+        "avg_speed": 43.25,
+        "avg_score": 13.1
+      },
+      "DEL-AV-07|5|1": {
+        "avg_speed": 44.06,
+        "avg_score": 10.3
+      },
+      "DEL-AV-07|6|0": {
+        "avg_speed": 42.02,
+        "avg_score": 16.47
+      },
+      "DEL-AV-07|6|1": {
+        "avg_speed": 44.53,
+        "avg_score": 9.98
+      },
+      "DEL-AV-07|7|0": {
+        "avg_speed": 38.04,
+        "avg_score": 29.37
+      },
+      "DEL-AV-07|7|1": {
+        "avg_speed": 43.81,
+        "avg_score": 11.02
+      },
+      "DEL-AV-07|8|0": {
+        "avg_speed": 29.2,
+        "avg_score": 52.67
+      },
+      "DEL-AV-07|8|1": {
+        "avg_speed": 43.56,
+        "avg_score": 13.21
+      },
+      "DEL-AV-07|9|0": {
+        "avg_speed": 19.15,
+        "avg_score": 77.46
+      },
+      "DEL-AV-07|9|1": {
+        "avg_speed": 41.38,
+        "avg_score": 18.59
+      },
+      "DEL-AV-07|10|0": {
+        "avg_speed": 19.7,
+        "avg_score": 77.89
+      },
+      "DEL-AV-07|10|1": {
+        "avg_speed": 39.36,
+        "avg_score": 26.99
+      },
+      "DEL-AV-07|11|0": {
+        "avg_speed": 28.68,
+        "avg_score": 55.3
+      },
+      "DEL-AV-07|11|1": {
+        "avg_speed": 33.46,
+        "avg_score": 40.6
+      },
+      "DEL-AV-07|12|0": {
+        "avg_speed": 34.12,
+        "avg_score": 40.59
+      },
+      "DEL-AV-07|12|1": {
+        "avg_speed": 30.81,
+        "avg_score": 50.92
+      },
+      "DEL-AV-07|13|0": {
+        "avg_speed": 32.2,
+        "avg_score": 45.46
+      },
+      "DEL-AV-07|13|1": {
+        "avg_speed": 26.26,
+        "avg_score": 59.94
+      },
+      "DEL-AV-07|14|0": {
+        "avg_speed": 32.66,
+        "avg_score": 45.01
+      },
+      "DEL-AV-07|14|1": {
+        "avg_speed": 24.18,
+        "avg_score": 64.02
+      },
+      "DEL-AV-07|15|0": {
+        "avg_speed": 34.46,
+        "avg_score": 39.64
+      },
+      "DEL-AV-07|15|1": {
+        "avg_speed": 26.66,
+        "avg_score": 60.77
+      },
+      "DEL-AV-07|16|0": {
+        "avg_speed": 35.32,
+        "avg_score": 36.4
+      },
+      "DEL-AV-07|16|1": {
+        "avg_speed": 29.74,
+        "avg_score": 50.4
+      },
+      "DEL-AV-07|17|0": {
+        "avg_speed": 25.44,
+        "avg_score": 62.82
+      },
+      "DEL-AV-07|17|1": {
+        "avg_speed": 32.14,
+        "avg_score": 47.09
+      },
+      "DEL-AV-07|18|0": {
+        "avg_speed": 16.76,
+        "avg_score": 84.09
+      },
+      "DEL-AV-07|18|1": {
+        "avg_speed": 24.82,
+        "avg_score": 68.2
+      },
+      "DEL-AV-07|19|0": {
+        "avg_speed": 14.73,
+        "avg_score": 88.51
+      },
+      "DEL-AV-07|19|1": {
+        "avg_speed": 21.1,
+        "avg_score": 75.43
+      },
+      "DEL-AV-07|20|0": {
+        "avg_speed": 21.77,
+        "avg_score": 72.08
+      },
+      "DEL-AV-07|20|1": {
+        "avg_speed": 22.14,
+        "avg_score": 70.45
+      },
+      "DEL-AV-07|21|0": {
+        "avg_speed": 32.17,
+        "avg_score": 45.74
+      },
+      "DEL-AV-07|21|1": {
+        "avg_speed": 28.98,
+        "avg_score": 54.89
+      },
+      "DEL-AV-07|22|0": {
+        "avg_speed": 39.63,
+        "avg_score": 24.63
+      },
+      "DEL-AV-07|22|1": {
+        "avg_speed": 34.73,
+        "avg_score": 37.26
+      },
+      "DEL-AV-07|23|0": {
+        "avg_speed": 42.35,
+        "avg_score": 16.79
+      },
+      "DEL-AV-07|23|1": {
+        "avg_speed": 41.22,
+        "avg_score": 20.74
+      },
+      "DEL-CP-01|0|0": {
+        "avg_speed": 44.13,
+        "avg_score": 10.99
+      },
+      "DEL-CP-01|0|1": {
+        "avg_speed": 43.17,
+        "avg_score": 13.76
+      },
+      "DEL-CP-01|1|0": {
+        "avg_speed": 44.3,
+        "avg_score": 10.74
+      },
+      "DEL-CP-01|1|1": {
+        "avg_speed": 43.96,
+        "avg_score": 10.39
+      },
+      "DEL-CP-01|2|0": {
+        "avg_speed": 43.6,
+        "avg_score": 12.11
+      },
+      "DEL-CP-01|2|1": {
+        "avg_speed": 44.65,
+        "avg_score": 9.07
+      },
+      "DEL-CP-01|3|0": {
+        "avg_speed": 43.81,
+        "avg_score": 11.37
+      },
+      "DEL-CP-01|3|1": {
+        "avg_speed": 43.92,
+        "avg_score": 12.15
+      },
+      "DEL-CP-01|4|0": {
+        "avg_speed": 43.81,
+        "avg_score": 11.54
+      },
+      "DEL-CP-01|4|1": {
+        "avg_speed": 44.4,
+        "avg_score": 11.13
+      },
+      "DEL-CP-01|5|0": {
+        "avg_speed": 42.87,
+        "avg_score": 12.07
+      },
+      "DEL-CP-01|5|1": {
+        "avg_speed": 42.74,
+        "avg_score": 14.77
+      },
+      "DEL-CP-01|6|0": {
+        "avg_speed": 43.06,
+        "avg_score": 15.35
+      },
+      "DEL-CP-01|6|1": {
+        "avg_speed": 42.66,
+        "avg_score": 14.17
+      },
+      "DEL-CP-01|7|0": {
+        "avg_speed": 38.98,
+        "avg_score": 26.54
+      },
+      "DEL-CP-01|7|1": {
+        "avg_speed": 43.71,
+        "avg_score": 12.77
+      },
+      "DEL-CP-01|8|0": {
+        "avg_speed": 30.74,
+        "avg_score": 49.48
+      },
+      "DEL-CP-01|8|1": {
+        "avg_speed": 42.74,
+        "avg_score": 13.77
+      },
+      "DEL-CP-01|9|0": {
+        "avg_speed": 20.68,
+        "avg_score": 75.3
+      },
+      "DEL-CP-01|9|1": {
+        "avg_speed": 40.67,
+        "avg_score": 22.1
+      },
+      "DEL-CP-01|10|0": {
+        "avg_speed": 21.97,
+        "avg_score": 73.15
+      },
+      "DEL-CP-01|10|1": {
+        "avg_speed": 39.21,
+        "avg_score": 27.59
+      },
+      "DEL-CP-01|11|0": {
+        "avg_speed": 30.93,
+        "avg_score": 49.92
+      },
+      "DEL-CP-01|11|1": {
+        "avg_speed": 34.88,
+        "avg_score": 36.14
+      },
+      "DEL-CP-01|12|0": {
+        "avg_speed": 35.18,
+        "avg_score": 35.91
+      },
+      "DEL-CP-01|12|1": {
+        "avg_speed": 28.08,
+        "avg_score": 52.13
+      },
+      "DEL-CP-01|13|0": {
+        "avg_speed": 33.46,
+        "avg_score": 43.12
+      },
+      "DEL-CP-01|13|1": {
+        "avg_speed": 26.23,
+        "avg_score": 60.95
+      },
+      "DEL-CP-01|14|0": {
+        "avg_speed": 33.05,
+        "avg_score": 42.23
+      },
+      "DEL-CP-01|14|1": {
+        "avg_speed": 24.05,
+        "avg_score": 65.97
+      },
+      "DEL-CP-01|15|0": {
+        "avg_speed": 35.14,
+        "avg_score": 37.47
+      },
+      "DEL-CP-01|15|1": {
+        "avg_speed": 25.61,
+        "avg_score": 62.68
+      },
+      "DEL-CP-01|16|0": {
+        "avg_speed": 36.28,
+        "avg_score": 33.39
+      },
+      "DEL-CP-01|16|1": {
+        "avg_speed": 28.49,
+        "avg_score": 53.67
+      },
+      "DEL-CP-01|17|0": {
+        "avg_speed": 28.42,
+        "avg_score": 54.5
+      },
+      "DEL-CP-01|17|1": {
+        "avg_speed": 30.64,
+        "avg_score": 48.64
+      },
+      "DEL-CP-01|18|0": {
+        "avg_speed": 18.94,
+        "avg_score": 79.65
+      },
+      "DEL-CP-01|18|1": {
+        "avg_speed": 24.88,
+        "avg_score": 66.39
+      },
+      "DEL-CP-01|19|0": {
+        "avg_speed": 16.83,
+        "avg_score": 82.11
+      },
+      "DEL-CP-01|19|1": {
+        "avg_speed": 20.05,
+        "avg_score": 77.5
+      },
+      "DEL-CP-01|20|0": {
+        "avg_speed": 24.03,
+        "avg_score": 66.21
+      },
+      "DEL-CP-01|20|1": {
+        "avg_speed": 21.78,
+        "avg_score": 73.33
+      },
+      "DEL-CP-01|21|0": {
+        "avg_speed": 33.62,
+        "avg_score": 41.37
+      },
+      "DEL-CP-01|21|1": {
+        "avg_speed": 26.54,
+        "avg_score": 60.06
+      },
+      "DEL-CP-01|22|0": {
+        "avg_speed": 39.63,
+        "avg_score": 24.73
+      },
+      "DEL-CP-01|22|1": {
+        "avg_speed": 36.55,
+        "avg_score": 33.49
+      },
+      "DEL-CP-01|23|0": {
+        "avg_speed": 42.84,
+        "avg_score": 14.45
+      },
+      "DEL-CP-01|23|1": {
+        "avg_speed": 41.45,
+        "avg_score": 21.26
+      },
+      "DEL-DK-03|0|0": {
+        "avg_speed": 61.34,
+        "avg_score": 11.79
+      },
+      "DEL-DK-03|0|1": {
+        "avg_speed": 62.17,
+        "avg_score": 9.92
+      },
+      "DEL-DK-03|1|0": {
+        "avg_speed": 61.8,
+        "avg_score": 11.72
+      },
+      "DEL-DK-03|1|1": {
+        "avg_speed": 60.92,
+        "avg_score": 10.68
+      },
+      "DEL-DK-03|2|0": {
+        "avg_speed": 60.22,
+        "avg_score": 13.45
+      },
+      "DEL-DK-03|2|1": {
+        "avg_speed": 61.18,
+        "avg_score": 10.07
+      },
+      "DEL-DK-03|3|0": {
+        "avg_speed": 62.15,
+        "avg_score": 11.12
+      },
+      "DEL-DK-03|3|1": {
+        "avg_speed": 61.55,
+        "avg_score": 11.52
+      },
+      "DEL-DK-03|4|0": {
+        "avg_speed": 61.44,
+        "avg_score": 10.32
+      },
+      "DEL-DK-03|4|1": {
+        "avg_speed": 62.58,
+        "avg_score": 10.17
+      },
+      "DEL-DK-03|5|0": {
+        "avg_speed": 60.36,
+        "avg_score": 12.76
+      },
+      "DEL-DK-03|5|1": {
+        "avg_speed": 62.1,
+        "avg_score": 10.54
+      },
+      "DEL-DK-03|6|0": {
+        "avg_speed": 60.24,
+        "avg_score": 15.34
+      },
+      "DEL-DK-03|6|1": {
+        "avg_speed": 62.27,
+        "avg_score": 8.63
+      },
+      "DEL-DK-03|7|0": {
+        "avg_speed": 55.04,
+        "avg_score": 26.81
+      },
+      "DEL-DK-03|7|1": {
+        "avg_speed": 62.13,
+        "avg_score": 11.74
+      },
+      "DEL-DK-03|8|0": {
+        "avg_speed": 42.72,
+        "avg_score": 49.22
+      },
+      "DEL-DK-03|8|1": {
+        "avg_speed": 60.04,
+        "avg_score": 13.61
+      },
+      "DEL-DK-03|9|0": {
+        "avg_speed": 29.15,
+        "avg_score": 74.98
+      },
+      "DEL-DK-03|9|1": {
+        "avg_speed": 58.75,
+        "avg_score": 16.44
+      },
+      "DEL-DK-03|10|0": {
+        "avg_speed": 30.61,
+        "avg_score": 71.97
+      },
+      "DEL-DK-03|10|1": {
+        "avg_speed": 52.65,
+        "avg_score": 29.25
+      },
+      "DEL-DK-03|11|0": {
+        "avg_speed": 43.53,
+        "avg_score": 47.88
+      },
+      "DEL-DK-03|11|1": {
+        "avg_speed": 50.12,
+        "avg_score": 36.77
+      },
+      "DEL-DK-03|12|0": {
+        "avg_speed": 49.58,
+        "avg_score": 37.03
+      },
+      "DEL-DK-03|12|1": {
+        "avg_speed": 44.67,
+        "avg_score": 45.18
+      },
+      "DEL-DK-03|13|0": {
+        "avg_speed": 47.17,
+        "avg_score": 41.61
+      },
+      "DEL-DK-03|13|1": {
+        "avg_speed": 39.59,
+        "avg_score": 56.1
+      },
+      "DEL-DK-03|14|0": {
+        "avg_speed": 47.1,
+        "avg_score": 41.39
+      },
+      "DEL-DK-03|14|1": {
+        "avg_speed": 36.96,
+        "avg_score": 60.55
+      },
+      "DEL-DK-03|15|0": {
+        "avg_speed": 49.22,
+        "avg_score": 37.89
+      },
+      "DEL-DK-03|15|1": {
+        "avg_speed": 41.32,
+        "avg_score": 54.4
+      },
+      "DEL-DK-03|16|0": {
+        "avg_speed": 50.08,
+        "avg_score": 34.54
+      },
+      "DEL-DK-03|16|1": {
+        "avg_speed": 44.62,
+        "avg_score": 46.01
+      },
+      "DEL-DK-03|17|0": {
+        "avg_speed": 38.55,
+        "avg_score": 57.54
+      },
+      "DEL-DK-03|17|1": {
+        "avg_speed": 44.66,
+        "avg_score": 45.47
+      },
+      "DEL-DK-03|18|0": {
+        "avg_speed": 26.96,
+        "avg_score": 78.55
+      },
+      "DEL-DK-03|18|1": {
+        "avg_speed": 34.67,
+        "avg_score": 63.63
+      },
+      "DEL-DK-03|19|0": {
+        "avg_speed": 24.16,
+        "avg_score": 83.0
+      },
+      "DEL-DK-03|19|1": {
+        "avg_speed": 31.71,
+        "avg_score": 70.62
+      },
+      "DEL-DK-03|20|0": {
+        "avg_speed": 35.36,
+        "avg_score": 66.14
+      },
+      "DEL-DK-03|20|1": {
+        "avg_speed": 33.58,
+        "avg_score": 66.13
+      },
+      "DEL-DK-03|21|0": {
+        "avg_speed": 46.53,
+        "avg_score": 41.94
+      },
+      "DEL-DK-03|21|1": {
+        "avg_speed": 41.86,
+        "avg_score": 50.45
+      },
+      "DEL-DK-03|22|0": {
+        "avg_speed": 55.38,
+        "avg_score": 24.91
+      },
+      "DEL-DK-03|22|1": {
+        "avg_speed": 51.44,
+        "avg_score": 33.79
+      },
+      "DEL-DK-03|23|0": {
+        "avg_speed": 60.04,
+        "avg_score": 14.72
+      },
+      "DEL-DK-03|23|1": {
+        "avg_speed": 57.79,
+        "avg_score": 19.45
+      },
+      "DEL-DWK-17|0|0": {
+        "avg_speed": 43.66,
+        "avg_score": 11.39
+      },
+      "DEL-DWK-17|0|1": {
+        "avg_speed": 44.64,
+        "avg_score": 9.88
+      },
+      "DEL-DWK-17|1|0": {
+        "avg_speed": 44.32,
+        "avg_score": 10.79
+      },
+      "DEL-DWK-17|1|1": {
+        "avg_speed": 44.67,
+        "avg_score": 10.85
+      },
+      "DEL-DWK-17|2|0": {
+        "avg_speed": 43.46,
+        "avg_score": 12.0
+      },
+      "DEL-DWK-17|2|1": {
+        "avg_speed": 44.98,
+        "avg_score": 8.77
+      },
+      "DEL-DWK-17|3|0": {
+        "avg_speed": 43.3,
+        "avg_score": 11.91
+      },
+      "DEL-DWK-17|3|1": {
+        "avg_speed": 44.28,
+        "avg_score": 10.32
+      },
+      "DEL-DWK-17|4|0": {
+        "avg_speed": 43.62,
+        "avg_score": 12.75
+      },
+      "DEL-DWK-17|4|1": {
+        "avg_speed": 45.63,
+        "avg_score": 10.33
+      },
+      "DEL-DWK-17|5|0": {
+        "avg_speed": 44.43,
+        "avg_score": 11.63
+      },
+      "DEL-DWK-17|5|1": {
+        "avg_speed": 44.09,
+        "avg_score": 10.71
+      },
+      "DEL-DWK-17|6|0": {
+        "avg_speed": 42.75,
+        "avg_score": 14.69
+      },
+      "DEL-DWK-17|6|1": {
+        "avg_speed": 43.62,
+        "avg_score": 13.95
+      },
+      "DEL-DWK-17|7|0": {
+        "avg_speed": 39.51,
+        "avg_score": 25.01
+      },
+      "DEL-DWK-17|7|1": {
+        "avg_speed": 43.44,
+        "avg_score": 11.22
+      },
+      "DEL-DWK-17|8|0": {
+        "avg_speed": 31.01,
+        "avg_score": 49.03
+      },
+      "DEL-DWK-17|8|1": {
+        "avg_speed": 43.8,
+        "avg_score": 12.51
+      },
+      "DEL-DWK-17|9|0": {
+        "avg_speed": 22.4,
+        "avg_score": 71.17
+      },
+      "DEL-DWK-17|9|1": {
+        "avg_speed": 41.76,
+        "avg_score": 19.54
+      },
+      "DEL-DWK-17|10|0": {
+        "avg_speed": 21.43,
+        "avg_score": 72.13
+      },
+      "DEL-DWK-17|10|1": {
+        "avg_speed": 40.14,
+        "avg_score": 25.88
+      },
+      "DEL-DWK-17|11|0": {
+        "avg_speed": 31.66,
+        "avg_score": 48.27
+      },
+      "DEL-DWK-17|11|1": {
+        "avg_speed": 35.41,
+        "avg_score": 34.75
+      },
+      "DEL-DWK-17|12|0": {
+        "avg_speed": 35.6,
+        "avg_score": 35.72
+      },
+      "DEL-DWK-17|12|1": {
+        "avg_speed": 31.6,
+        "avg_score": 44.29
+      },
+      "DEL-DWK-17|13|0": {
+        "avg_speed": 34.27,
+        "avg_score": 39.45
+      },
+      "DEL-DWK-17|13|1": {
+        "avg_speed": 29.47,
+        "avg_score": 50.88
+      },
+      "DEL-DWK-17|14|0": {
+        "avg_speed": 34.55,
+        "avg_score": 39.26
+      },
+      "DEL-DWK-17|14|1": {
+        "avg_speed": 27.98,
+        "avg_score": 54.99
+      },
+      "DEL-DWK-17|15|0": {
+        "avg_speed": 35.44,
+        "avg_score": 36.44
+      },
+      "DEL-DWK-17|15|1": {
+        "avg_speed": 28.62,
+        "avg_score": 53.53
+      },
+      "DEL-DWK-17|16|0": {
+        "avg_speed": 36.74,
+        "avg_score": 32.73
+      },
+      "DEL-DWK-17|16|1": {
+        "avg_speed": 33.62,
+        "avg_score": 42.42
+      },
+      "DEL-DWK-17|17|0": {
+        "avg_speed": 28.28,
+        "avg_score": 55.25
+      },
+      "DEL-DWK-17|17|1": {
+        "avg_speed": 34.21,
+        "avg_score": 40.21
+      },
+      "DEL-DWK-17|18|0": {
+        "avg_speed": 19.3,
+        "avg_score": 77.38
+      },
+      "DEL-DWK-17|18|1": {
+        "avg_speed": 26.58,
+        "avg_score": 58.64
+      },
+      "DEL-DWK-17|19|0": {
+        "avg_speed": 17.95,
+        "avg_score": 80.08
+      },
+      "DEL-DWK-17|19|1": {
+        "avg_speed": 23.88,
+        "avg_score": 65.63
+      },
+      "DEL-DWK-17|20|0": {
+        "avg_speed": 25.08,
+        "avg_score": 63.38
+      },
+      "DEL-DWK-17|20|1": {
+        "avg_speed": 25.23,
+        "avg_score": 64.99
+      },
+      "DEL-DWK-17|21|0": {
+        "avg_speed": 34.39,
+        "avg_score": 39.99
+      },
+      "DEL-DWK-17|21|1": {
+        "avg_speed": 31.36,
+        "avg_score": 48.28
+      },
+      "DEL-DWK-17|22|0": {
+        "avg_speed": 40.42,
+        "avg_score": 23.56
+      },
+      "DEL-DWK-17|22|1": {
+        "avg_speed": 36.6,
+        "avg_score": 33.08
+      },
+      "DEL-DWK-17|23|0": {
+        "avg_speed": 42.39,
+        "avg_score": 15.73
+      },
+      "DEL-DWK-17|23|1": {
+        "avg_speed": 41.14,
+        "avg_score": 19.34
+      },
+      "DEL-GHZ-20|0|0": {
+        "avg_speed": 70.19,
+        "avg_score": 11.04
+      },
+      "DEL-GHZ-20|0|1": {
+        "avg_speed": 70.97,
+        "avg_score": 9.51
+      },
+      "DEL-GHZ-20|1|0": {
+        "avg_speed": 70.04,
+        "avg_score": 11.61
+      },
+      "DEL-GHZ-20|1|1": {
+        "avg_speed": 71.24,
+        "avg_score": 9.17
+      },
+      "DEL-GHZ-20|2|0": {
+        "avg_speed": 71.04,
+        "avg_score": 9.56
+      },
+      "DEL-GHZ-20|2|1": {
+        "avg_speed": 71.99,
+        "avg_score": 6.88
+      },
+      "DEL-GHZ-20|3|0": {
+        "avg_speed": 69.96,
+        "avg_score": 11.63
+      },
+      "DEL-GHZ-20|3|1": {
+        "avg_speed": 71.7,
+        "avg_score": 8.73
+      },
+      "DEL-GHZ-20|4|0": {
+        "avg_speed": 69.74,
+        "avg_score": 10.72
+      },
+      "DEL-GHZ-20|4|1": {
+        "avg_speed": 69.89,
+        "avg_score": 12.01
+      },
+      "DEL-GHZ-20|5|0": {
+        "avg_speed": 70.61,
+        "avg_score": 10.86
+      },
+      "DEL-GHZ-20|5|1": {
+        "avg_speed": 72.9,
+        "avg_score": 7.32
+      },
+      "DEL-GHZ-20|6|0": {
+        "avg_speed": 68.62,
+        "avg_score": 14.11
+      },
+      "DEL-GHZ-20|6|1": {
+        "avg_speed": 69.58,
+        "avg_score": 14.04
+      },
+      "DEL-GHZ-20|7|0": {
+        "avg_speed": 65.13,
+        "avg_score": 21.31
+      },
+      "DEL-GHZ-20|7|1": {
+        "avg_speed": 70.38,
+        "avg_score": 10.05
+      },
+      "DEL-GHZ-20|8|0": {
+        "avg_speed": 52.88,
+        "avg_score": 43.11
+      },
+      "DEL-GHZ-20|8|1": {
+        "avg_speed": 71.04,
+        "avg_score": 9.43
+      },
+      "DEL-GHZ-20|9|0": {
+        "avg_speed": 39.36,
+        "avg_score": 64.82
+      },
+      "DEL-GHZ-20|9|1": {
+        "avg_speed": 66.25,
+        "avg_score": 17.73
+      },
+      "DEL-GHZ-20|10|0": {
+        "avg_speed": 40.32,
+        "avg_score": 63.54
+      },
+      "DEL-GHZ-20|10|1": {
+        "avg_speed": 65.87,
+        "avg_score": 21.18
+      },
+      "DEL-GHZ-20|11|0": {
+        "avg_speed": 53.12,
+        "avg_score": 43.03
+      },
+      "DEL-GHZ-20|11|1": {
+        "avg_speed": 61.16,
+        "avg_score": 29.6
+      },
+      "DEL-GHZ-20|12|0": {
+        "avg_speed": 60.25,
+        "avg_score": 30.18
+      },
+      "DEL-GHZ-20|12|1": {
+        "avg_speed": 53.42,
+        "avg_score": 41.34
+      },
+      "DEL-GHZ-20|13|0": {
+        "avg_speed": 56.25,
+        "avg_score": 37.67
+      },
+      "DEL-GHZ-20|13|1": {
+        "avg_speed": 49.18,
+        "avg_score": 48.24
+      },
+      "DEL-GHZ-20|14|0": {
+        "avg_speed": 56.7,
+        "avg_score": 35.81
+      },
+      "DEL-GHZ-20|14|1": {
+        "avg_speed": 48.88,
+        "avg_score": 49.48
+      },
+      "DEL-GHZ-20|15|0": {
+        "avg_speed": 58.63,
+        "avg_score": 33.06
+      },
+      "DEL-GHZ-20|15|1": {
+        "avg_speed": 51.52,
+        "avg_score": 45.98
+      },
+      "DEL-GHZ-20|16|0": {
+        "avg_speed": 60.98,
+        "avg_score": 29.3
+      },
+      "DEL-GHZ-20|16|1": {
+        "avg_speed": 54.3,
+        "avg_score": 40.58
+      },
+      "DEL-GHZ-20|17|0": {
+        "avg_speed": 48.03,
+        "avg_score": 50.88
+      },
+      "DEL-GHZ-20|17|1": {
+        "avg_speed": 53.78,
+        "avg_score": 41.13
+      },
+      "DEL-GHZ-20|18|0": {
+        "avg_speed": 37.24,
+        "avg_score": 68.2
+      },
+      "DEL-GHZ-20|18|1": {
+        "avg_speed": 45.22,
+        "avg_score": 55.85
+      },
+      "DEL-GHZ-20|19|0": {
+        "avg_speed": 34.59,
+        "avg_score": 72.54
+      },
+      "DEL-GHZ-20|19|1": {
+        "avg_speed": 42.27,
+        "avg_score": 61.17
+      },
+      "DEL-GHZ-20|20|0": {
+        "avg_speed": 44.14,
+        "avg_score": 57.53
+      },
+      "DEL-GHZ-20|20|1": {
+        "avg_speed": 45.85,
+        "avg_score": 54.9
+      },
+      "DEL-GHZ-20|21|0": {
+        "avg_speed": 57.02,
+        "avg_score": 36.11
+      },
+      "DEL-GHZ-20|21|1": {
+        "avg_speed": 52.69,
+        "avg_score": 43.17
+      },
+      "DEL-GHZ-20|22|0": {
+        "avg_speed": 65.53,
+        "avg_score": 21.29
+      },
+      "DEL-GHZ-20|22|1": {
+        "avg_speed": 62.58,
+        "avg_score": 27.48
+      },
+      "DEL-GHZ-20|23|0": {
+        "avg_speed": 69.57,
+        "avg_score": 11.76
+      },
+      "DEL-GHZ-20|23|1": {
+        "avg_speed": 67.85,
+        "avg_score": 16.07
+      },
+      "DEL-ITO-02|0|0": {
+        "avg_speed": 43.04,
+        "avg_score": 13.44
+      },
+      "DEL-ITO-02|0|1": {
+        "avg_speed": 42.46,
+        "avg_score": 15.85
+      },
+      "DEL-ITO-02|1|0": {
+        "avg_speed": 43.54,
+        "avg_score": 11.7
+      },
+      "DEL-ITO-02|1|1": {
+        "avg_speed": 42.76,
+        "avg_score": 12.96
+      },
+      "DEL-ITO-02|2|0": {
+        "avg_speed": 43.34,
+        "avg_score": 12.5
+      },
+      "DEL-ITO-02|2|1": {
+        "avg_speed": 43.94,
+        "avg_score": 10.11
+      },
+      "DEL-ITO-02|3|0": {
+        "avg_speed": 43.58,
+        "avg_score": 13.53
+      },
+      "DEL-ITO-02|3|1": {
+        "avg_speed": 43.89,
+        "avg_score": 13.87
+      },
+      "DEL-ITO-02|4|0": {
+        "avg_speed": 43.2,
+        "avg_score": 12.93
+      },
+      "DEL-ITO-02|4|1": {
+        "avg_speed": 44.17,
+        "avg_score": 9.9
+      },
+      "DEL-ITO-02|5|0": {
+        "avg_speed": 43.69,
+        "avg_score": 12.86
+      },
+      "DEL-ITO-02|5|1": {
+        "avg_speed": 43.74,
+        "avg_score": 11.51
+      },
+      "DEL-ITO-02|6|0": {
+        "avg_speed": 42.4,
+        "avg_score": 16.47
+      },
+      "DEL-ITO-02|6|1": {
+        "avg_speed": 42.75,
+        "avg_score": 13.16
+      },
+      "DEL-ITO-02|7|0": {
+        "avg_speed": 38.59,
+        "avg_score": 28.09
+      },
+      "DEL-ITO-02|7|1": {
+        "avg_speed": 45.18,
+        "avg_score": 10.84
+      },
+      "DEL-ITO-02|8|0": {
+        "avg_speed": 27.98,
+        "avg_score": 56.85
+      },
+      "DEL-ITO-02|8|1": {
+        "avg_speed": 42.68,
+        "avg_score": 16.55
+      },
+      "DEL-ITO-02|9|0": {
+        "avg_speed": 14.65,
+        "avg_score": 89.43
+      },
+      "DEL-ITO-02|9|1": {
+        "avg_speed": 41.68,
+        "avg_score": 20.21
+      },
+      "DEL-ITO-02|10|0": {
+        "avg_speed": 15.04,
+        "avg_score": 89.34
+      },
+      "DEL-ITO-02|10|1": {
+        "avg_speed": 39.25,
+        "avg_score": 27.13
+      },
+      "DEL-ITO-02|11|0": {
+        "avg_speed": 28.53,
+        "avg_score": 55.24
+      },
+      "DEL-ITO-02|11|1": {
+        "avg_speed": 33.98,
+        "avg_score": 40.01
+      },
+      "DEL-ITO-02|12|0": {
+        "avg_speed": 33.69,
+        "avg_score": 41.35
+      },
+      "DEL-ITO-02|12|1": {
+        "avg_speed": 30.01,
+        "avg_score": 51.86
+      },
+      "DEL-ITO-02|13|0": {
+        "avg_speed": 32.33,
+        "avg_score": 45.11
+      },
+      "DEL-ITO-02|13|1": {
+        "avg_speed": 25.19,
+        "avg_score": 64.0
+      },
+      "DEL-ITO-02|14|0": {
+        "avg_speed": 31.92,
+        "avg_score": 46.12
+      },
+      "DEL-ITO-02|14|1": {
+        "avg_speed": 24.5,
+        "avg_score": 65.02
+      },
+      "DEL-ITO-02|15|0": {
+        "avg_speed": 32.96,
+        "avg_score": 42.52
+      },
+      "DEL-ITO-02|15|1": {
+        "avg_speed": 25.76,
+        "avg_score": 60.55
+      },
+      "DEL-ITO-02|16|0": {
+        "avg_speed": 34.95,
+        "avg_score": 37.23
+      },
+      "DEL-ITO-02|16|1": {
+        "avg_speed": 29.12,
+        "avg_score": 51.91
+      },
+      "DEL-ITO-02|17|0": {
+        "avg_speed": 24.01,
+        "avg_score": 66.45
+      },
+      "DEL-ITO-02|17|1": {
+        "avg_speed": 31.17,
+        "avg_score": 47.53
+      },
+      "DEL-ITO-02|18|0": {
+        "avg_speed": 13.15,
+        "avg_score": 94.82
+      },
+      "DEL-ITO-02|18|1": {
+        "avg_speed": 22.52,
+        "avg_score": 68.53
+      },
+      "DEL-ITO-02|19|0": {
+        "avg_speed": 11.01,
+        "avg_score": 98.19
+      },
+      "DEL-ITO-02|19|1": {
+        "avg_speed": 19.66,
+        "avg_score": 78.53
+      },
+      "DEL-ITO-02|20|0": {
+        "avg_speed": 16.63,
+        "avg_score": 84.39
+      },
+      "DEL-ITO-02|20|1": {
+        "avg_speed": 20.2,
+        "avg_score": 74.58
+      },
+      "DEL-ITO-02|21|0": {
+        "avg_speed": 31.24,
+        "avg_score": 47.83
+      },
+      "DEL-ITO-02|21|1": {
+        "avg_speed": 27.14,
+        "avg_score": 57.96
+      },
+      "DEL-ITO-02|22|0": {
+        "avg_speed": 38.94,
+        "avg_score": 26.83
+      },
+      "DEL-ITO-02|22|1": {
+        "avg_speed": 34.68,
+        "avg_score": 37.49
+      },
+      "DEL-ITO-02|23|0": {
+        "avg_speed": 41.37,
+        "avg_score": 18.7
+      },
+      "DEL-ITO-02|23|1": {
+        "avg_speed": 40.01,
+        "avg_score": 23.21
+      },
+      "DEL-KB-15|0|0": {
+        "avg_speed": 39.04,
+        "avg_score": 12.64
+      },
+      "DEL-KB-15|0|1": {
+        "avg_speed": 39.36,
+        "avg_score": 10.93
+      },
+      "DEL-KB-15|1|0": {
+        "avg_speed": 38.99,
+        "avg_score": 11.75
+      },
+      "DEL-KB-15|1|1": {
+        "avg_speed": 39.82,
+        "avg_score": 13.19
+      },
+      "DEL-KB-15|2|0": {
+        "avg_speed": 38.82,
+        "avg_score": 12.76
+      },
+      "DEL-KB-15|2|1": {
+        "avg_speed": 40.41,
+        "avg_score": 8.49
+      },
+      "DEL-KB-15|3|0": {
+        "avg_speed": 38.73,
+        "avg_score": 12.41
+      },
+      "DEL-KB-15|3|1": {
+        "avg_speed": 39.1,
+        "avg_score": 11.18
+      },
+      "DEL-KB-15|4|0": {
+        "avg_speed": 39.33,
+        "avg_score": 12.88
+      },
+      "DEL-KB-15|4|1": {
+        "avg_speed": 39.88,
+        "avg_score": 10.28
+      },
+      "DEL-KB-15|5|0": {
+        "avg_speed": 39.03,
+        "avg_score": 13.66
+      },
+      "DEL-KB-15|5|1": {
+        "avg_speed": 38.72,
+        "avg_score": 10.02
+      },
+      "DEL-KB-15|6|0": {
+        "avg_speed": 37.49,
+        "avg_score": 16.94
+      },
+      "DEL-KB-15|6|1": {
+        "avg_speed": 39.78,
+        "avg_score": 11.77
+      },
+      "DEL-KB-15|7|0": {
+        "avg_speed": 34.76,
+        "avg_score": 25.6
+      },
+      "DEL-KB-15|7|1": {
+        "avg_speed": 40.18,
+        "avg_score": 11.95
+      },
+      "DEL-KB-15|8|0": {
+        "avg_speed": 26.57,
+        "avg_score": 51.65
+      },
+      "DEL-KB-15|8|1": {
+        "avg_speed": 39.32,
+        "avg_score": 13.62
+      },
+      "DEL-KB-15|9|0": {
+        "avg_speed": 17.24,
+        "avg_score": 77.76
+      },
+      "DEL-KB-15|9|1": {
+        "avg_speed": 36.56,
+        "avg_score": 23.28
+      },
+      "DEL-KB-15|10|0": {
+        "avg_speed": 18.14,
+        "avg_score": 76.06
+      },
+      "DEL-KB-15|10|1": {
+        "avg_speed": 34.38,
+        "avg_score": 30.88
+      },
+      "DEL-KB-15|11|0": {
+        "avg_speed": 25.94,
+        "avg_score": 52.88
+      },
+      "DEL-KB-15|11|1": {
+        "avg_speed": 30.13,
+        "avg_score": 41.9
+      },
+      "DEL-KB-15|12|0": {
+        "avg_speed": 31.22,
+        "avg_score": 38.17
+      },
+      "DEL-KB-15|12|1": {
+        "avg_speed": 26.07,
+        "avg_score": 53.29
+      },
+      "DEL-KB-15|13|0": {
+        "avg_speed": 29.81,
+        "avg_score": 42.04
+      },
+      "DEL-KB-15|13|1": {
+        "avg_speed": 21.21,
+        "avg_score": 66.77
+      },
+      "DEL-KB-15|14|0": {
+        "avg_speed": 30.1,
+        "avg_score": 41.97
+      },
+      "DEL-KB-15|14|1": {
+        "avg_speed": 20.57,
+        "avg_score": 69.94
+      },
+      "DEL-KB-15|15|0": {
+        "avg_speed": 31.69,
+        "avg_score": 38.35
+      },
+      "DEL-KB-15|15|1": {
+        "avg_speed": 22.5,
+        "avg_score": 62.36
+      },
+      "DEL-KB-15|16|0": {
+        "avg_speed": 32.5,
+        "avg_score": 34.04
+      },
+      "DEL-KB-15|16|1": {
+        "avg_speed": 26.0,
+        "avg_score": 55.38
+      },
+      "DEL-KB-15|17|0": {
+        "avg_speed": 24.29,
+        "avg_score": 59.33
+      },
+      "DEL-KB-15|17|1": {
+        "avg_speed": 27.61,
+        "avg_score": 50.75
+      },
+      "DEL-KB-15|18|0": {
+        "avg_speed": 16.55,
+        "avg_score": 81.59
+      },
+      "DEL-KB-15|18|1": {
+        "avg_speed": 20.24,
+        "avg_score": 72.38
+      },
+      "DEL-KB-15|19|0": {
+        "avg_speed": 14.78,
+        "avg_score": 86.55
+      },
+      "DEL-KB-15|19|1": {
+        "avg_speed": 17.17,
+        "avg_score": 79.31
+      },
+      "DEL-KB-15|20|0": {
+        "avg_speed": 20.4,
+        "avg_score": 69.12
+      },
+      "DEL-KB-15|20|1": {
+        "avg_speed": 17.89,
+        "avg_score": 76.54
+      },
+      "DEL-KB-15|21|0": {
+        "avg_speed": 30.03,
+        "avg_score": 43.32
+      },
+      "DEL-KB-15|21|1": {
+        "avg_speed": 24.85,
+        "avg_score": 58.69
+      },
+      "DEL-KB-15|22|0": {
+        "avg_speed": 35.67,
+        "avg_score": 25.27
+      },
+      "DEL-KB-15|22|1": {
+        "avg_speed": 31.84,
+        "avg_score": 38.91
+      },
+      "DEL-KB-15|23|0": {
+        "avg_speed": 38.32,
+        "avg_score": 14.96
+      },
+      "DEL-KB-15|23|1": {
+        "avg_speed": 34.83,
+        "avg_score": 23.66
+      },
+      "DEL-KG-06|0|0": {
+        "avg_speed": 53.11,
+        "avg_score": 11.42
+      },
+      "DEL-KG-06|0|1": {
+        "avg_speed": 54.23,
+        "avg_score": 9.17
+      },
+      "DEL-KG-06|1|0": {
+        "avg_speed": 52.13,
+        "avg_score": 12.32
+      },
+      "DEL-KG-06|1|1": {
+        "avg_speed": 53.05,
+        "avg_score": 10.17
+      },
+      "DEL-KG-06|2|0": {
+        "avg_speed": 52.25,
+        "avg_score": 11.47
+      },
+      "DEL-KG-06|2|1": {
+        "avg_speed": 53.21,
+        "avg_score": 8.47
+      },
+      "DEL-KG-06|3|0": {
+        "avg_speed": 52.17,
+        "avg_score": 11.88
+      },
+      "DEL-KG-06|3|1": {
+        "avg_speed": 53.24,
+        "avg_score": 10.6
+      },
+      "DEL-KG-06|4|0": {
+        "avg_speed": 51.82,
+        "avg_score": 13.02
+      },
+      "DEL-KG-06|4|1": {
+        "avg_speed": 51.89,
+        "avg_score": 12.21
+      },
+      "DEL-KG-06|5|0": {
+        "avg_speed": 53.35,
+        "avg_score": 10.21
+      },
+      "DEL-KG-06|5|1": {
+        "avg_speed": 53.39,
+        "avg_score": 11.44
+      },
+      "DEL-KG-06|6|0": {
+        "avg_speed": 51.13,
+        "avg_score": 15.74
+      },
+      "DEL-KG-06|6|1": {
+        "avg_speed": 51.69,
+        "avg_score": 13.92
+      },
+      "DEL-KG-06|7|0": {
+        "avg_speed": 47.32,
+        "avg_score": 24.25
+      },
+      "DEL-KG-06|7|1": {
+        "avg_speed": 52.97,
+        "avg_score": 10.96
+      },
+      "DEL-KG-06|8|0": {
+        "avg_speed": 36.35,
+        "avg_score": 50.21
+      },
+      "DEL-KG-06|8|1": {
+        "avg_speed": 51.97,
+        "avg_score": 13.71
+      },
+      "DEL-KG-06|9|0": {
+        "avg_speed": 24.29,
+        "avg_score": 74.96
+      },
+      "DEL-KG-06|9|1": {
+        "avg_speed": 50.89,
+        "avg_score": 17.88
+      },
+      "DEL-KG-06|10|0": {
+        "avg_speed": 24.79,
+        "avg_score": 75.06
+      },
+      "DEL-KG-06|10|1": {
+        "avg_speed": 46.95,
+        "avg_score": 25.23
+      },
+      "DEL-KG-06|11|0": {
+        "avg_speed": 36.69,
+        "avg_score": 49.67
+      },
+      "DEL-KG-06|11|1": {
+        "avg_speed": 42.54,
+        "avg_score": 34.68
+      },
+      "DEL-KG-06|12|0": {
+        "avg_speed": 42.24,
+        "avg_score": 37.59
+      },
+      "DEL-KG-06|12|1": {
+        "avg_speed": 37.98,
+        "avg_score": 47.45
+      },
+      "DEL-KG-06|13|0": {
+        "avg_speed": 39.76,
+        "avg_score": 42.93
+      },
+      "DEL-KG-06|13|1": {
+        "avg_speed": 33.94,
+        "avg_score": 55.88
+      },
+      "DEL-KG-06|14|0": {
+        "avg_speed": 40.71,
+        "avg_score": 41.55
+      },
+      "DEL-KG-06|14|1": {
+        "avg_speed": 32.87,
+        "avg_score": 58.94
+      },
+      "DEL-KG-06|15|0": {
+        "avg_speed": 42.6,
+        "avg_score": 36.25
+      },
+      "DEL-KG-06|15|1": {
+        "avg_speed": 34.14,
+        "avg_score": 55.48
+      },
+      "DEL-KG-06|16|0": {
+        "avg_speed": 43.41,
+        "avg_score": 34.46
+      },
+      "DEL-KG-06|16|1": {
+        "avg_speed": 37.84,
+        "avg_score": 47.03
+      },
+      "DEL-KG-06|17|0": {
+        "avg_speed": 34.3,
+        "avg_score": 56.3
+      },
+      "DEL-KG-06|17|1": {
+        "avg_speed": 38.22,
+        "avg_score": 45.07
+      },
+      "DEL-KG-06|18|0": {
+        "avg_speed": 22.58,
+        "avg_score": 79.48
+      },
+      "DEL-KG-06|18|1": {
+        "avg_speed": 31.66,
+        "avg_score": 61.19
+      },
+      "DEL-KG-06|19|0": {
+        "avg_speed": 21.4,
+        "avg_score": 82.08
+      },
+      "DEL-KG-06|19|1": {
+        "avg_speed": 27.16,
+        "avg_score": 70.23
+      },
+      "DEL-KG-06|20|0": {
+        "avg_speed": 29.67,
+        "avg_score": 64.91
+      },
+      "DEL-KG-06|20|1": {
+        "avg_speed": 27.9,
+        "avg_score": 67.66
+      },
+      "DEL-KG-06|21|0": {
+        "avg_speed": 40.27,
+        "avg_score": 42.35
+      },
+      "DEL-KG-06|21|1": {
+        "avg_speed": 36.91,
+        "avg_score": 49.85
+      },
+      "DEL-KG-06|22|0": {
+        "avg_speed": 47.57,
+        "avg_score": 24.65
+      },
+      "DEL-KG-06|22|1": {
+        "avg_speed": 44.57,
+        "avg_score": 32.54
+      },
+      "DEL-KG-06|23|0": {
+        "avg_speed": 52.04,
+        "avg_score": 14.16
+      },
+      "DEL-KG-06|23|1": {
+        "avg_speed": 48.9,
+        "avg_score": 20.49
+      },
+      "DEL-MAH-13|0|0": {
+        "avg_speed": 61.6,
+        "avg_score": 11.05
+      },
+      "DEL-MAH-13|0|1": {
+        "avg_speed": 61.16,
+        "avg_score": 10.87
+      },
+      "DEL-MAH-13|1|0": {
+        "avg_speed": 61.57,
+        "avg_score": 11.68
+      },
+      "DEL-MAH-13|1|1": {
+        "avg_speed": 61.39,
+        "avg_score": 12.29
+      },
+      "DEL-MAH-13|2|0": {
+        "avg_speed": 61.83,
+        "avg_score": 10.88
+      },
+      "DEL-MAH-13|2|1": {
+        "avg_speed": 61.25,
+        "avg_score": 10.73
+      },
+      "DEL-MAH-13|3|0": {
+        "avg_speed": 61.62,
+        "avg_score": 12.12
+      },
+      "DEL-MAH-13|3|1": {
+        "avg_speed": 61.9,
+        "avg_score": 11.68
+      },
+      "DEL-MAH-13|4|0": {
+        "avg_speed": 60.86,
+        "avg_score": 11.38
+      },
+      "DEL-MAH-13|4|1": {
+        "avg_speed": 61.44,
+        "avg_score": 11.35
+      },
+      "DEL-MAH-13|5|0": {
+        "avg_speed": 60.78,
+        "avg_score": 12.52
+      },
+      "DEL-MAH-13|5|1": {
+        "avg_speed": 61.31,
+        "avg_score": 11.47
+      },
+      "DEL-MAH-13|6|0": {
+        "avg_speed": 59.39,
+        "avg_score": 16.11
+      },
+      "DEL-MAH-13|6|1": {
+        "avg_speed": 62.44,
+        "avg_score": 9.21
+      },
+      "DEL-MAH-13|7|0": {
+        "avg_speed": 54.33,
+        "avg_score": 26.45
+      },
+      "DEL-MAH-13|7|1": {
+        "avg_speed": 61.63,
+        "avg_score": 9.71
+      },
+      "DEL-MAH-13|8|0": {
+        "avg_speed": 42.07,
+        "avg_score": 50.52
+      },
+      "DEL-MAH-13|8|1": {
+        "avg_speed": 59.77,
+        "avg_score": 13.74
+      },
+      "DEL-MAH-13|9|0": {
+        "avg_speed": 30.21,
+        "avg_score": 73.78
+      },
+      "DEL-MAH-13|9|1": {
+        "avg_speed": 58.25,
+        "avg_score": 19.16
+      },
+      "DEL-MAH-13|10|0": {
+        "avg_speed": 28.44,
+        "avg_score": 75.11
+      },
+      "DEL-MAH-13|10|1": {
+        "avg_speed": 53.48,
+        "avg_score": 27.52
+      },
+      "DEL-MAH-13|11|0": {
+        "avg_speed": 43.69,
+        "avg_score": 49.09
+      },
+      "DEL-MAH-13|11|1": {
+        "avg_speed": 50.5,
+        "avg_score": 36.49
+      },
+      "DEL-MAH-13|12|0": {
+        "avg_speed": 49.46,
+        "avg_score": 36.69
+      },
+      "DEL-MAH-13|12|1": {
+        "avg_speed": 43.82,
+        "avg_score": 47.5
+      },
+      "DEL-MAH-13|13|0": {
+        "avg_speed": 46.71,
+        "avg_score": 42.18
+      },
+      "DEL-MAH-13|13|1": {
+        "avg_speed": 39.16,
+        "avg_score": 56.46
+      },
+      "DEL-MAH-13|14|0": {
+        "avg_speed": 47.4,
+        "avg_score": 40.35
+      },
+      "DEL-MAH-13|14|1": {
+        "avg_speed": 35.9,
+        "avg_score": 61.07
+      },
+      "DEL-MAH-13|15|0": {
+        "avg_speed": 50.51,
+        "avg_score": 35.63
+      },
+      "DEL-MAH-13|15|1": {
+        "avg_speed": 35.48,
+        "avg_score": 60.73
+      },
+      "DEL-MAH-13|16|0": {
+        "avg_speed": 51.47,
+        "avg_score": 33.14
+      },
+      "DEL-MAH-13|16|1": {
+        "avg_speed": 43.74,
+        "avg_score": 47.24
+      },
+      "DEL-MAH-13|17|0": {
+        "avg_speed": 39.33,
+        "avg_score": 57.27
+      },
+      "DEL-MAH-13|17|1": {
+        "avg_speed": 43.98,
+        "avg_score": 47.62
+      },
+      "DEL-MAH-13|18|0": {
+        "avg_speed": 25.61,
+        "avg_score": 81.05
+      },
+      "DEL-MAH-13|18|1": {
+        "avg_speed": 35.83,
+        "avg_score": 62.01
+      },
+      "DEL-MAH-13|19|0": {
+        "avg_speed": 23.61,
+        "avg_score": 83.56
+      },
+      "DEL-MAH-13|19|1": {
+        "avg_speed": 30.23,
+        "avg_score": 72.37
+      },
+      "DEL-MAH-13|20|0": {
+        "avg_speed": 33.29,
+        "avg_score": 67.53
+      },
+      "DEL-MAH-13|20|1": {
+        "avg_speed": 33.46,
+        "avg_score": 67.46
+      },
+      "DEL-MAH-13|21|0": {
+        "avg_speed": 47.58,
+        "avg_score": 41.0
+      },
+      "DEL-MAH-13|21|1": {
+        "avg_speed": 43.57,
+        "avg_score": 51.19
+      },
+      "DEL-MAH-13|22|0": {
+        "avg_speed": 55.13,
+        "avg_score": 25.59
+      },
+      "DEL-MAH-13|22|1": {
+        "avg_speed": 50.29,
+        "avg_score": 35.0
+      },
+      "DEL-MAH-13|23|0": {
+        "avg_speed": 60.14,
+        "avg_score": 14.39
+      },
+      "DEL-MAH-13|23|1": {
+        "avg_speed": 58.74,
+        "avg_score": 17.94
+      },
+      "DEL-MOO-14|0|0": {
+        "avg_speed": 51.55,
+        "avg_score": 13.0
+      },
+      "DEL-MOO-14|0|1": {
+        "avg_speed": 52.56,
+        "avg_score": 8.92
+      },
+      "DEL-MOO-14|1|0": {
+        "avg_speed": 52.51,
+        "avg_score": 13.3
+      },
+      "DEL-MOO-14|1|1": {
+        "avg_speed": 53.22,
+        "avg_score": 9.92
+      },
+      "DEL-MOO-14|2|0": {
+        "avg_speed": 53.16,
+        "avg_score": 11.05
+      },
+      "DEL-MOO-14|2|1": {
+        "avg_speed": 53.51,
+        "avg_score": 9.26
+      },
+      "DEL-MOO-14|3|0": {
+        "avg_speed": 52.6,
+        "avg_score": 12.12
+      },
+      "DEL-MOO-14|3|1": {
+        "avg_speed": 54.14,
+        "avg_score": 9.48
+      },
+      "DEL-MOO-14|4|0": {
+        "avg_speed": 52.12,
+        "avg_score": 12.17
+      },
+      "DEL-MOO-14|4|1": {
+        "avg_speed": 52.27,
+        "avg_score": 11.67
+      },
+      "DEL-MOO-14|5|0": {
+        "avg_speed": 52.66,
+        "avg_score": 10.4
+      },
+      "DEL-MOO-14|5|1": {
+        "avg_speed": 53.77,
+        "avg_score": 10.04
+      },
+      "DEL-MOO-14|6|0": {
+        "avg_speed": 50.83,
+        "avg_score": 15.56
+      },
+      "DEL-MOO-14|6|1": {
+        "avg_speed": 54.47,
+        "avg_score": 7.87
+      },
+      "DEL-MOO-14|7|0": {
+        "avg_speed": 46.31,
+        "avg_score": 26.63
+      },
+      "DEL-MOO-14|7|1": {
+        "avg_speed": 52.37,
+        "avg_score": 12.09
+      },
+      "DEL-MOO-14|8|0": {
+        "avg_speed": 36.49,
+        "avg_score": 50.1
+      },
+      "DEL-MOO-14|8|1": {
+        "avg_speed": 53.22,
+        "avg_score": 12.17
+      },
+      "DEL-MOO-14|9|0": {
+        "avg_speed": 25.99,
+        "avg_score": 73.69
+      },
+      "DEL-MOO-14|9|1": {
+        "avg_speed": 49.11,
+        "avg_score": 21.34
+      },
+      "DEL-MOO-14|10|0": {
+        "avg_speed": 25.21,
+        "avg_score": 74.49
+      },
+      "DEL-MOO-14|10|1": {
+        "avg_speed": 48.16,
+        "avg_score": 23.58
+      },
+      "DEL-MOO-14|11|0": {
+        "avg_speed": 36.38,
+        "avg_score": 50.92
+      },
+      "DEL-MOO-14|11|1": {
+        "avg_speed": 41.57,
+        "avg_score": 38.95
+      },
+      "DEL-MOO-14|12|0": {
+        "avg_speed": 42.41,
+        "avg_score": 36.6
+      },
+      "DEL-MOO-14|12|1": {
+        "avg_speed": 38.12,
+        "avg_score": 46.85
+      },
+      "DEL-MOO-14|13|0": {
+        "avg_speed": 39.76,
+        "avg_score": 41.98
+      },
+      "DEL-MOO-14|13|1": {
+        "avg_speed": 33.69,
+        "avg_score": 54.92
+      },
+      "DEL-MOO-14|14|0": {
+        "avg_speed": 39.8,
+        "avg_score": 42.43
+      },
+      "DEL-MOO-14|14|1": {
+        "avg_speed": 32.6,
+        "avg_score": 57.74
+      },
+      "DEL-MOO-14|15|0": {
+        "avg_speed": 42.43,
+        "avg_score": 37.18
+      },
+      "DEL-MOO-14|15|1": {
+        "avg_speed": 34.5,
+        "avg_score": 55.22
+      },
+      "DEL-MOO-14|16|0": {
+        "avg_speed": 43.4,
+        "avg_score": 34.1
+      },
+      "DEL-MOO-14|16|1": {
+        "avg_speed": 38.45,
+        "avg_score": 45.77
+      },
+      "DEL-MOO-14|17|0": {
+        "avg_speed": 33.26,
+        "avg_score": 57.41
+      },
+      "DEL-MOO-14|17|1": {
+        "avg_speed": 38.37,
+        "avg_score": 46.98
+      },
+      "DEL-MOO-14|18|0": {
+        "avg_speed": 21.54,
+        "avg_score": 81.41
+      },
+      "DEL-MOO-14|18|1": {
+        "avg_speed": 31.14,
+        "avg_score": 63.0
+      },
+      "DEL-MOO-14|19|0": {
+        "avg_speed": 20.43,
+        "avg_score": 84.86
+      },
+      "DEL-MOO-14|19|1": {
+        "avg_speed": 24.41,
+        "avg_score": 74.81
+      },
+      "DEL-MOO-14|20|0": {
+        "avg_speed": 27.75,
+        "avg_score": 68.54
+      },
+      "DEL-MOO-14|20|1": {
+        "avg_speed": 28.0,
+        "avg_score": 69.09
+      },
+      "DEL-MOO-14|21|0": {
+        "avg_speed": 39.83,
+        "avg_score": 42.68
+      },
+      "DEL-MOO-14|21|1": {
+        "avg_speed": 35.43,
+        "avg_score": 52.46
+      },
+      "DEL-MOO-14|22|0": {
+        "avg_speed": 48.0,
+        "avg_score": 24.17
+      },
+      "DEL-MOO-14|22|1": {
+        "avg_speed": 42.52,
+        "avg_score": 35.12
+      },
+      "DEL-MOO-14|23|0": {
+        "avg_speed": 51.63,
+        "avg_score": 14.92
+      },
+      "DEL-MOO-14|23|1": {
+        "avg_speed": 51.01,
+        "avg_score": 19.13
+      },
+      "DEL-PB-16|0|0": {
+        "avg_speed": 53.0,
+        "avg_score": 10.83
+      },
+      "DEL-PB-16|0|1": {
+        "avg_speed": 52.24,
+        "avg_score": 11.32
+      },
+      "DEL-PB-16|1|0": {
+        "avg_speed": 52.71,
+        "avg_score": 12.91
+      },
+      "DEL-PB-16|1|1": {
+        "avg_speed": 52.85,
+        "avg_score": 10.14
+      },
+      "DEL-PB-16|2|0": {
+        "avg_speed": 51.83,
+        "avg_score": 13.34
+      },
+      "DEL-PB-16|2|1": {
+        "avg_speed": 53.81,
+        "avg_score": 8.67
+      },
+      "DEL-PB-16|3|0": {
+        "avg_speed": 52.76,
+        "avg_score": 11.74
+      },
+      "DEL-PB-16|3|1": {
+        "avg_speed": 53.97,
+        "avg_score": 9.74
+      },
+      "DEL-PB-16|4|0": {
+        "avg_speed": 52.19,
+        "avg_score": 12.62
+      },
+      "DEL-PB-16|4|1": {
+        "avg_speed": 53.03,
+        "avg_score": 10.02
+      },
+      "DEL-PB-16|5|0": {
+        "avg_speed": 52.06,
+        "avg_score": 13.29
+      },
+      "DEL-PB-16|5|1": {
+        "avg_speed": 53.49,
+        "avg_score": 8.26
+      },
+      "DEL-PB-16|6|0": {
+        "avg_speed": 51.39,
+        "avg_score": 14.1
+      },
+      "DEL-PB-16|6|1": {
+        "avg_speed": 53.93,
+        "avg_score": 9.62
+      },
+      "DEL-PB-16|7|0": {
+        "avg_speed": 46.86,
+        "avg_score": 26.16
+      },
+      "DEL-PB-16|7|1": {
+        "avg_speed": 51.52,
+        "avg_score": 13.31
+      },
+      "DEL-PB-16|8|0": {
+        "avg_speed": 35.61,
+        "avg_score": 52.35
+      },
+      "DEL-PB-16|8|1": {
+        "avg_speed": 51.81,
+        "avg_score": 15.32
+      },
+      "DEL-PB-16|9|0": {
+        "avg_speed": 25.33,
+        "avg_score": 75.86
+      },
+      "DEL-PB-16|9|1": {
+        "avg_speed": 48.68,
+        "avg_score": 20.66
+      },
+      "DEL-PB-16|10|0": {
+        "avg_speed": 23.61,
+        "avg_score": 77.17
+      },
+      "DEL-PB-16|10|1": {
+        "avg_speed": 47.79,
+        "avg_score": 24.66
+      },
+      "DEL-PB-16|11|0": {
+        "avg_speed": 36.09,
+        "avg_score": 51.66
+      },
+      "DEL-PB-16|11|1": {
+        "avg_speed": 41.51,
+        "avg_score": 37.83
+      },
+      "DEL-PB-16|12|0": {
+        "avg_speed": 41.84,
+        "avg_score": 38.47
+      },
+      "DEL-PB-16|12|1": {
+        "avg_speed": 36.97,
+        "avg_score": 47.26
+      },
+      "DEL-PB-16|13|0": {
+        "avg_speed": 38.66,
+        "avg_score": 44.66
+      },
+      "DEL-PB-16|13|1": {
+        "avg_speed": 34.02,
+        "avg_score": 56.41
+      },
+      "DEL-PB-16|14|0": {
+        "avg_speed": 38.69,
+        "avg_score": 45.79
+      },
+      "DEL-PB-16|14|1": {
+        "avg_speed": 29.89,
+        "avg_score": 63.74
+      },
+      "DEL-PB-16|15|0": {
+        "avg_speed": 42.23,
+        "avg_score": 37.59
+      },
+      "DEL-PB-16|15|1": {
+        "avg_speed": 31.21,
+        "avg_score": 59.38
+      },
+      "DEL-PB-16|16|0": {
+        "avg_speed": 43.47,
+        "avg_score": 34.37
+      },
+      "DEL-PB-16|16|1": {
+        "avg_speed": 36.23,
+        "avg_score": 49.36
+      },
+      "DEL-PB-16|17|0": {
+        "avg_speed": 33.35,
+        "avg_score": 58.01
+      },
+      "DEL-PB-16|17|1": {
+        "avg_speed": 38.2,
+        "avg_score": 46.04
+      },
+      "DEL-PB-16|18|0": {
+        "avg_speed": 21.63,
+        "avg_score": 80.86
+      },
+      "DEL-PB-16|18|1": {
+        "avg_speed": 30.36,
+        "avg_score": 62.55
+      },
+      "DEL-PB-16|19|0": {
+        "avg_speed": 19.38,
+        "avg_score": 84.92
+      },
+      "DEL-PB-16|19|1": {
+        "avg_speed": 26.62,
+        "avg_score": 72.83
+      },
+      "DEL-PB-16|20|0": {
+        "avg_speed": 27.14,
+        "avg_score": 70.41
+      },
+      "DEL-PB-16|20|1": {
+        "avg_speed": 26.77,
+        "avg_score": 70.63
+      },
+      "DEL-PB-16|21|0": {
+        "avg_speed": 39.08,
+        "avg_score": 44.5
+      },
+      "DEL-PB-16|21|1": {
+        "avg_speed": 34.16,
+        "avg_score": 53.74
+      },
+      "DEL-PB-16|22|0": {
+        "avg_speed": 47.16,
+        "avg_score": 24.81
+      },
+      "DEL-PB-16|22|1": {
+        "avg_speed": 43.32,
+        "avg_score": 32.97
+      },
+      "DEL-PB-16|23|0": {
+        "avg_speed": 51.22,
+        "avg_score": 16.08
+      },
+      "DEL-PB-16|23|1": {
+        "avg_speed": 48.95,
+        "avg_score": 19.72
+      },
+      "DEL-ROH-18|0|0": {
+        "avg_speed": 53.45,
+        "avg_score": 9.63
+      },
+      "DEL-ROH-18|0|1": {
+        "avg_speed": 52.99,
+        "avg_score": 10.25
+      },
+      "DEL-ROH-18|1|0": {
+        "avg_speed": 53.02,
+        "avg_score": 8.62
+      },
+      "DEL-ROH-18|1|1": {
+        "avg_speed": 53.58,
+        "avg_score": 10.96
+      },
+      "DEL-ROH-18|2|0": {
+        "avg_speed": 52.83,
+        "avg_score": 10.56
+      },
+      "DEL-ROH-18|2|1": {
+        "avg_speed": 53.68,
+        "avg_score": 7.5
+      },
+      "DEL-ROH-18|3|0": {
+        "avg_speed": 52.4,
+        "avg_score": 10.94
+      },
+      "DEL-ROH-18|3|1": {
+        "avg_speed": 53.84,
+        "avg_score": 9.24
+      },
+      "DEL-ROH-18|4|0": {
+        "avg_speed": 53.32,
+        "avg_score": 10.86
+      },
+      "DEL-ROH-18|4|1": {
+        "avg_speed": 52.72,
+        "avg_score": 10.35
+      },
+      "DEL-ROH-18|5|0": {
+        "avg_speed": 53.05,
+        "avg_score": 10.68
+      },
+      "DEL-ROH-18|5|1": {
+        "avg_speed": 52.55,
+        "avg_score": 10.44
+      },
+      "DEL-ROH-18|6|0": {
+        "avg_speed": 52.38,
+        "avg_score": 11.74
+      },
+      "DEL-ROH-18|6|1": {
+        "avg_speed": 53.19,
+        "avg_score": 7.59
+      },
+      "DEL-ROH-18|7|0": {
+        "avg_speed": 47.58,
+        "avg_score": 23.91
+      },
+      "DEL-ROH-18|7|1": {
+        "avg_speed": 53.21,
+        "avg_score": 9.67
+      },
+      "DEL-ROH-18|8|0": {
+        "avg_speed": 40.83,
+        "avg_score": 40.43
+      },
+      "DEL-ROH-18|8|1": {
+        "avg_speed": 53.32,
+        "avg_score": 9.41
+      },
+      "DEL-ROH-18|9|0": {
+        "avg_speed": 31.65,
+        "avg_score": 59.79
+      },
+      "DEL-ROH-18|9|1": {
+        "avg_speed": 52.0,
+        "avg_score": 14.58
+      },
+      "DEL-ROH-18|10|0": {
+        "avg_speed": 31.43,
+        "avg_score": 61.86
+      },
+      "DEL-ROH-18|10|1": {
+        "avg_speed": 48.13,
+        "avg_score": 23.77
+      },
+      "DEL-ROH-18|11|0": {
+        "avg_speed": 40.2,
+        "avg_score": 41.48
+      },
+      "DEL-ROH-18|11|1": {
+        "avg_speed": 46.21,
+        "avg_score": 29.08
+      },
+      "DEL-ROH-18|12|0": {
+        "avg_speed": 44.98,
+        "avg_score": 31.29
+      },
+      "DEL-ROH-18|12|1": {
+        "avg_speed": 40.7,
+        "avg_score": 40.2
+      },
+      "DEL-ROH-18|13|0": {
+        "avg_speed": 43.11,
+        "avg_score": 34.54
+      },
+      "DEL-ROH-18|13|1": {
+        "avg_speed": 37.97,
+        "avg_score": 47.64
+      },
+      "DEL-ROH-18|14|0": {
+        "avg_speed": 42.33,
+        "avg_score": 36.48
+      },
+      "DEL-ROH-18|14|1": {
+        "avg_speed": 37.09,
+        "avg_score": 48.94
+      },
+      "DEL-ROH-18|15|0": {
+        "avg_speed": 45.51,
+        "avg_score": 29.15
+      },
+      "DEL-ROH-18|15|1": {
+        "avg_speed": 39.05,
+        "avg_score": 45.54
+      },
+      "DEL-ROH-18|16|0": {
+        "avg_speed": 44.7,
+        "avg_score": 30.3
+      },
+      "DEL-ROH-18|16|1": {
+        "avg_speed": 41.22,
+        "avg_score": 39.34
+      },
+      "DEL-ROH-18|17|0": {
+        "avg_speed": 37.38,
+        "avg_score": 47.45
+      },
+      "DEL-ROH-18|17|1": {
+        "avg_speed": 42.25,
+        "avg_score": 37.52
+      },
+      "DEL-ROH-18|18|0": {
+        "avg_speed": 30.52,
+        "avg_score": 63.95
+      },
+      "DEL-ROH-18|18|1": {
+        "avg_speed": 36.52,
+        "avg_score": 49.23
+      },
+      "DEL-ROH-18|19|0": {
+        "avg_speed": 28.01,
+        "avg_score": 69.01
+      },
+      "DEL-ROH-18|19|1": {
+        "avg_speed": 32.64,
+        "avg_score": 59.97
+      },
+      "DEL-ROH-18|20|0": {
+        "avg_speed": 34.36,
+        "avg_score": 54.27
+      },
+      "DEL-ROH-18|20|1": {
+        "avg_speed": 34.63,
+        "avg_score": 54.48
+      },
+      "DEL-ROH-18|21|0": {
+        "avg_speed": 42.5,
+        "avg_score": 36.28
+      },
+      "DEL-ROH-18|21|1": {
+        "avg_speed": 39.43,
+        "avg_score": 42.32
+      },
+      "DEL-ROH-18|22|0": {
+        "avg_speed": 48.55,
+        "avg_score": 21.83
+      },
+      "DEL-ROH-18|22|1": {
+        "avg_speed": 46.83,
+        "avg_score": 26.72
+      },
+      "DEL-ROH-18|23|0": {
+        "avg_speed": 51.89,
+        "avg_score": 11.88
+      },
+      "DEL-ROH-18|23|1": {
+        "avg_speed": 49.17,
+        "avg_score": 18.79
+      },
+      "FBD-BAD-19|0|0": {
+        "avg_speed": 60.77,
+        "avg_score": 12.76
+      },
+      "FBD-BAD-19|0|1": {
+        "avg_speed": 62.33,
+        "avg_score": 10.35
+      },
+      "FBD-BAD-19|1|0": {
+        "avg_speed": 61.5,
+        "avg_score": 12.01
+      },
+      "FBD-BAD-19|1|1": {
+        "avg_speed": 61.37,
+        "avg_score": 11.32
+      },
+      "FBD-BAD-19|2|0": {
+        "avg_speed": 61.79,
+        "avg_score": 10.25
+      },
+      "FBD-BAD-19|2|1": {
+        "avg_speed": 63.2,
+        "avg_score": 7.16
+      },
+      "FBD-BAD-19|3|0": {
+        "avg_speed": 61.29,
+        "avg_score": 12.1
+      },
+      "FBD-BAD-19|3|1": {
+        "avg_speed": 62.1,
+        "avg_score": 9.6
+      },
+      "FBD-BAD-19|4|0": {
+        "avg_speed": 61.71,
+        "avg_score": 10.94
+      },
+      "FBD-BAD-19|4|1": {
+        "avg_speed": 63.27,
+        "avg_score": 8.89
+      },
+      "FBD-BAD-19|5|0": {
+        "avg_speed": 60.78,
+        "avg_score": 12.14
+      },
+      "FBD-BAD-19|5|1": {
+        "avg_speed": 61.71,
+        "avg_score": 11.58
+      },
+      "FBD-BAD-19|6|0": {
+        "avg_speed": 60.34,
+        "avg_score": 14.4
+      },
+      "FBD-BAD-19|6|1": {
+        "avg_speed": 61.95,
+        "avg_score": 10.99
+      },
+      "FBD-BAD-19|7|0": {
+        "avg_speed": 55.29,
+        "avg_score": 25.49
+      },
+      "FBD-BAD-19|7|1": {
+        "avg_speed": 63.49,
+        "avg_score": 8.88
+      },
+      "FBD-BAD-19|8|0": {
+        "avg_speed": 42.12,
+        "avg_score": 50.49
+      },
+      "FBD-BAD-19|8|1": {
+        "avg_speed": 61.27,
+        "avg_score": 13.5
+      },
+      "FBD-BAD-19|9|0": {
+        "avg_speed": 30.46,
+        "avg_score": 71.25
+      },
+      "FBD-BAD-19|9|1": {
+        "avg_speed": 59.57,
+        "avg_score": 16.1
+      },
+      "FBD-BAD-19|10|0": {
+        "avg_speed": 29.28,
+        "avg_score": 74.08
+      },
+      "FBD-BAD-19|10|1": {
+        "avg_speed": 55.47,
+        "avg_score": 23.88
+      },
+      "FBD-BAD-19|11|0": {
+        "avg_speed": 42.71,
+        "avg_score": 50.29
+      },
+      "FBD-BAD-19|11|1": {
+        "avg_speed": 50.08,
+        "avg_score": 36.26
+      },
+      "FBD-BAD-19|12|0": {
+        "avg_speed": 49.92,
+        "avg_score": 35.98
+      },
+      "FBD-BAD-19|12|1": {
+        "avg_speed": 43.54,
+        "avg_score": 47.19
+      },
+      "FBD-BAD-19|13|0": {
+        "avg_speed": 46.88,
+        "avg_score": 41.8
+      },
+      "FBD-BAD-19|13|1": {
+        "avg_speed": 40.63,
+        "avg_score": 54.19
+      },
+      "FBD-BAD-19|14|0": {
+        "avg_speed": 46.76,
+        "avg_score": 40.95
+      },
+      "FBD-BAD-19|14|1": {
+        "avg_speed": 37.75,
+        "avg_score": 59.63
+      },
+      "FBD-BAD-19|15|0": {
+        "avg_speed": 50.08,
+        "avg_score": 35.15
+      },
+      "FBD-BAD-19|15|1": {
+        "avg_speed": 37.9,
+        "avg_score": 57.42
+      },
+      "FBD-BAD-19|16|0": {
+        "avg_speed": 52.03,
+        "avg_score": 30.94
+      },
+      "FBD-BAD-19|16|1": {
+        "avg_speed": 45.87,
+        "avg_score": 44.64
+      },
+      "FBD-BAD-19|17|0": {
+        "avg_speed": 39.31,
+        "avg_score": 55.89
+      },
+      "FBD-BAD-19|17|1": {
+        "avg_speed": 44.71,
+        "avg_score": 46.36
+      },
+      "FBD-BAD-19|18|0": {
+        "avg_speed": 26.59,
+        "avg_score": 78.2
+      },
+      "FBD-BAD-19|18|1": {
+        "avg_speed": 36.79,
+        "avg_score": 61.1
+      },
+      "FBD-BAD-19|19|0": {
+        "avg_speed": 25.21,
+        "avg_score": 81.52
+      },
+      "FBD-BAD-19|19|1": {
+        "avg_speed": 30.98,
+        "avg_score": 71.25
+      },
+      "FBD-BAD-19|20|0": {
+        "avg_speed": 33.88,
+        "avg_score": 65.31
+      },
+      "FBD-BAD-19|20|1": {
+        "avg_speed": 32.48,
+        "avg_score": 68.78
+      },
+      "FBD-BAD-19|21|0": {
+        "avg_speed": 46.17,
+        "avg_score": 44.51
+      },
+      "FBD-BAD-19|21|1": {
+        "avg_speed": 42.44,
+        "avg_score": 51.15
+      },
+      "FBD-BAD-19|22|0": {
+        "avg_speed": 56.12,
+        "avg_score": 23.49
+      },
+      "FBD-BAD-19|22|1": {
+        "avg_speed": 51.7,
+        "avg_score": 31.86
+      },
+      "FBD-BAD-19|23|0": {
+        "avg_speed": 58.9,
+        "avg_score": 15.94
+      },
+      "FBD-BAD-19|23|1": {
+        "avg_speed": 58.6,
+        "avg_score": 18.57
+      },
+      "GGN-CC-08|0|0": {
+        "avg_speed": 69.89,
+        "avg_score": 12.31
+      },
+      "GGN-CC-08|0|1": {
+        "avg_speed": 69.1,
+        "avg_score": 14.2
+      },
+      "GGN-CC-08|1|0": {
+        "avg_speed": 69.47,
+        "avg_score": 12.79
+      },
+      "GGN-CC-08|1|1": {
+        "avg_speed": 68.84,
+        "avg_score": 13.71
+      },
+      "GGN-CC-08|2|0": {
+        "avg_speed": 69.52,
+        "avg_score": 12.82
+      },
+      "GGN-CC-08|2|1": {
+        "avg_speed": 70.12,
+        "avg_score": 12.93
+      },
+      "GGN-CC-08|3|0": {
+        "avg_speed": 69.77,
+        "avg_score": 11.84
+      },
+      "GGN-CC-08|3|1": {
+        "avg_speed": 70.04,
+        "avg_score": 11.48
+      },
+      "GGN-CC-08|4|0": {
+        "avg_speed": 70.5,
+        "avg_score": 11.16
+      },
+      "GGN-CC-08|4|1": {
+        "avg_speed": 70.4,
+        "avg_score": 10.64
+      },
+      "GGN-CC-08|5|0": {
+        "avg_speed": 70.27,
+        "avg_score": 11.61
+      },
+      "GGN-CC-08|5|1": {
+        "avg_speed": 70.56,
+        "avg_score": 10.73
+      },
+      "GGN-CC-08|6|0": {
+        "avg_speed": 68.05,
+        "avg_score": 15.05
+      },
+      "GGN-CC-08|6|1": {
+        "avg_speed": 70.76,
+        "avg_score": 11.36
+      },
+      "GGN-CC-08|7|0": {
+        "avg_speed": 62.01,
+        "avg_score": 26.32
+      },
+      "GGN-CC-08|7|1": {
+        "avg_speed": 69.25,
+        "avg_score": 12.87
+      },
+      "GGN-CC-08|8|0": {
+        "avg_speed": 50.4,
+        "avg_score": 47.47
+      },
+      "GGN-CC-08|8|1": {
+        "avg_speed": 69.31,
+        "avg_score": 13.67
+      },
+      "GGN-CC-08|9|0": {
+        "avg_speed": 29.76,
+        "avg_score": 79.37
+      },
+      "GGN-CC-08|9|1": {
+        "avg_speed": 63.93,
+        "avg_score": 23.15
+      },
+      "GGN-CC-08|10|0": {
+        "avg_speed": 30.52,
+        "avg_score": 79.76
+      },
+      "GGN-CC-08|10|1": {
+        "avg_speed": 60.21,
+        "avg_score": 30.74
+      },
+      "GGN-CC-08|11|0": {
+        "avg_speed": 49.37,
+        "avg_score": 49.78
+      },
+      "GGN-CC-08|11|1": {
+        "avg_speed": 54.71,
+        "avg_score": 40.27
+      },
+      "GGN-CC-08|12|0": {
+        "avg_speed": 57.3,
+        "avg_score": 35.91
+      },
+      "GGN-CC-08|12|1": {
+        "avg_speed": 47.72,
+        "avg_score": 52.38
+      },
+      "GGN-CC-08|13|0": {
+        "avg_speed": 53.47,
+        "avg_score": 42.28
+      },
+      "GGN-CC-08|13|1": {
+        "avg_speed": 42.48,
+        "avg_score": 60.41
+      },
+      "GGN-CC-08|14|0": {
+        "avg_speed": 54.95,
+        "avg_score": 40.1
+      },
+      "GGN-CC-08|14|1": {
+        "avg_speed": 39.68,
+        "avg_score": 65.28
+      },
+      "GGN-CC-08|15|0": {
+        "avg_speed": 56.71,
+        "avg_score": 36.59
+      },
+      "GGN-CC-08|15|1": {
+        "avg_speed": 42.7,
+        "avg_score": 59.94
+      },
+      "GGN-CC-08|16|0": {
+        "avg_speed": 58.67,
+        "avg_score": 33.05
+      },
+      "GGN-CC-08|16|1": {
+        "avg_speed": 47.5,
+        "avg_score": 51.55
+      },
+      "GGN-CC-08|17|0": {
+        "avg_speed": 45.07,
+        "avg_score": 55.17
+      },
+      "GGN-CC-08|17|1": {
+        "avg_speed": 48.39,
+        "avg_score": 49.76
+      },
+      "GGN-CC-08|18|0": {
+        "avg_speed": 26.12,
+        "avg_score": 85.29
+      },
+      "GGN-CC-08|18|1": {
+        "avg_speed": 37.88,
+        "avg_score": 67.93
+      },
+      "GGN-CC-08|19|0": {
+        "avg_speed": 24.17,
+        "avg_score": 88.39
+      },
+      "GGN-CC-08|19|1": {
+        "avg_speed": 31.25,
+        "avg_score": 77.32
+      },
+      "GGN-CC-08|20|0": {
+        "avg_speed": 36.35,
+        "avg_score": 69.67
+      },
+      "GGN-CC-08|20|1": {
+        "avg_speed": 34.46,
+        "avg_score": 72.71
+      },
+      "GGN-CC-08|21|0": {
+        "avg_speed": 54.86,
+        "avg_score": 39.43
+      },
+      "GGN-CC-08|21|1": {
+        "avg_speed": 44.75,
+        "avg_score": 55.68
+      },
+      "GGN-CC-08|22|0": {
+        "avg_speed": 63.76,
+        "avg_score": 23.44
+      },
+      "GGN-CC-08|22|1": {
+        "avg_speed": 54.64,
+        "avg_score": 38.75
+      },
+      "GGN-CC-08|23|0": {
+        "avg_speed": 67.45,
+        "avg_score": 16.14
+      },
+      "GGN-CC-08|23|1": {
+        "avg_speed": 65.85,
+        "avg_score": 20.13
+      },
+      "GGN-RC-09|0|0": {
+        "avg_speed": 71.64,
+        "avg_score": 9.15
+      },
+      "GGN-RC-09|0|1": {
+        "avg_speed": 70.08,
+        "avg_score": 9.81
+      },
+      "GGN-RC-09|1|0": {
+        "avg_speed": 70.42,
+        "avg_score": 10.26
+      },
+      "GGN-RC-09|1|1": {
+        "avg_speed": 68.9,
+        "avg_score": 12.62
+      },
+      "GGN-RC-09|2|0": {
+        "avg_speed": 69.97,
+        "avg_score": 11.65
+      },
+      "GGN-RC-09|2|1": {
+        "avg_speed": 70.0,
+        "avg_score": 12.73
+      },
+      "GGN-RC-09|3|0": {
+        "avg_speed": 70.89,
+        "avg_score": 10.25
+      },
+      "GGN-RC-09|3|1": {
+        "avg_speed": 70.32,
+        "avg_score": 11.23
+      },
+      "GGN-RC-09|4|0": {
+        "avg_speed": 70.6,
+        "avg_score": 11.08
+      },
+      "GGN-RC-09|4|1": {
+        "avg_speed": 70.93,
+        "avg_score": 9.16
+      },
+      "GGN-RC-09|5|0": {
+        "avg_speed": 69.14,
+        "avg_score": 12.66
+      },
+      "GGN-RC-09|5|1": {
+        "avg_speed": 71.07,
+        "avg_score": 8.38
+      },
+      "GGN-RC-09|6|0": {
+        "avg_speed": 68.75,
+        "avg_score": 14.63
+      },
+      "GGN-RC-09|6|1": {
+        "avg_speed": 71.92,
+        "avg_score": 8.37
+      },
+      "GGN-RC-09|7|0": {
+        "avg_speed": 64.0,
+        "avg_score": 23.46
+      },
+      "GGN-RC-09|7|1": {
+        "avg_speed": 69.57,
+        "avg_score": 12.63
+      },
+      "GGN-RC-09|8|0": {
+        "avg_speed": 52.09,
+        "avg_score": 44.63
+      },
+      "GGN-RC-09|8|1": {
+        "avg_speed": 69.37,
+        "avg_score": 11.95
+      },
+      "GGN-RC-09|9|0": {
+        "avg_speed": 39.45,
+        "avg_score": 65.01
+      },
+      "GGN-RC-09|9|1": {
+        "avg_speed": 67.66,
+        "avg_score": 17.1
+      },
+      "GGN-RC-09|10|0": {
+        "avg_speed": 39.46,
+        "avg_score": 65.23
+      },
+      "GGN-RC-09|10|1": {
+        "avg_speed": 64.97,
+        "avg_score": 20.79
+      },
+      "GGN-RC-09|11|0": {
+        "avg_speed": 52.77,
+        "avg_score": 43.71
+      },
+      "GGN-RC-09|11|1": {
+        "avg_speed": 59.73,
+        "avg_score": 30.07
+      },
+      "GGN-RC-09|12|0": {
+        "avg_speed": 58.79,
+        "avg_score": 32.31
+      },
+      "GGN-RC-09|12|1": {
+        "avg_speed": 53.11,
+        "avg_score": 43.03
+      },
+      "GGN-RC-09|13|0": {
+        "avg_speed": 56.64,
+        "avg_score": 36.5
+      },
+      "GGN-RC-09|13|1": {
+        "avg_speed": 47.89,
+        "avg_score": 50.79
+      },
+      "GGN-RC-09|14|0": {
+        "avg_speed": 57.17,
+        "avg_score": 35.51
+      },
+      "GGN-RC-09|14|1": {
+        "avg_speed": 46.07,
+        "avg_score": 53.53
+      },
+      "GGN-RC-09|15|0": {
+        "avg_speed": 58.08,
+        "avg_score": 34.0
+      },
+      "GGN-RC-09|15|1": {
+        "avg_speed": 47.79,
+        "avg_score": 52.05
+      },
+      "GGN-RC-09|16|0": {
+        "avg_speed": 58.98,
+        "avg_score": 32.73
+      },
+      "GGN-RC-09|16|1": {
+        "avg_speed": 53.92,
+        "avg_score": 41.83
+      },
+      "GGN-RC-09|17|0": {
+        "avg_speed": 48.7,
+        "avg_score": 50.29
+      },
+      "GGN-RC-09|17|1": {
+        "avg_speed": 52.73,
+        "avg_score": 43.19
+      },
+      "GGN-RC-09|18|0": {
+        "avg_speed": 36.24,
+        "avg_score": 70.82
+      },
+      "GGN-RC-09|18|1": {
+        "avg_speed": 45.27,
+        "avg_score": 56.15
+      },
+      "GGN-RC-09|19|0": {
+        "avg_speed": 33.66,
+        "avg_score": 74.1
+      },
+      "GGN-RC-09|19|1": {
+        "avg_speed": 41.02,
+        "avg_score": 62.68
+      },
+      "GGN-RC-09|20|0": {
+        "avg_speed": 42.4,
+        "avg_score": 60.45
+      },
+      "GGN-RC-09|20|1": {
+        "avg_speed": 41.2,
+        "avg_score": 61.59
+      },
+      "GGN-RC-09|21|0": {
+        "avg_speed": 56.07,
+        "avg_score": 37.51
+      },
+      "GGN-RC-09|21|1": {
+        "avg_speed": 49.94,
+        "avg_score": 48.09
+      },
+      "GGN-RC-09|22|0": {
+        "avg_speed": 65.06,
+        "avg_score": 21.2
+      },
+      "GGN-RC-09|22|1": {
+        "avg_speed": 60.55,
+        "avg_score": 29.25
+      },
+      "GGN-RC-09|23|0": {
+        "avg_speed": 68.89,
+        "avg_score": 13.62
+      },
+      "GGN-RC-09|23|1": {
+        "avg_speed": 65.73,
+        "avg_score": 20.79
+      },
+      "NOI-DND-10|0|0": {
+        "avg_speed": 70.98,
+        "avg_score": 10.54
+      },
+      "NOI-DND-10|0|1": {
+        "avg_speed": 70.0,
+        "avg_score": 11.05
+      },
+      "NOI-DND-10|1|0": {
+        "avg_speed": 70.45,
+        "avg_score": 11.75
+      },
+      "NOI-DND-10|1|1": {
+        "avg_speed": 70.68,
+        "avg_score": 11.32
+      },
+      "NOI-DND-10|2|0": {
+        "avg_speed": 70.48,
+        "avg_score": 10.82
+      },
+      "NOI-DND-10|2|1": {
+        "avg_speed": 71.89,
+        "avg_score": 7.27
+      },
+      "NOI-DND-10|3|0": {
+        "avg_speed": 70.26,
+        "avg_score": 11.19
+      },
+      "NOI-DND-10|3|1": {
+        "avg_speed": 70.5,
+        "avg_score": 9.68
+      },
+      "NOI-DND-10|4|0": {
+        "avg_speed": 70.39,
+        "avg_score": 11.82
+      },
+      "NOI-DND-10|4|1": {
+        "avg_speed": 70.55,
+        "avg_score": 11.36
+      },
+      "NOI-DND-10|5|0": {
+        "avg_speed": 70.25,
+        "avg_score": 11.26
+      },
+      "NOI-DND-10|5|1": {
+        "avg_speed": 71.08,
+        "avg_score": 11.07
+      },
+      "NOI-DND-10|6|0": {
+        "avg_speed": 68.44,
+        "avg_score": 14.51
+      },
+      "NOI-DND-10|6|1": {
+        "avg_speed": 69.2,
+        "avg_score": 12.53
+      },
+      "NOI-DND-10|7|0": {
+        "avg_speed": 63.43,
+        "avg_score": 24.37
+      },
+      "NOI-DND-10|7|1": {
+        "avg_speed": 71.29,
+        "avg_score": 9.15
+      },
+      "NOI-DND-10|8|0": {
+        "avg_speed": 51.02,
+        "avg_score": 45.58
+      },
+      "NOI-DND-10|8|1": {
+        "avg_speed": 70.97,
+        "avg_score": 9.75
+      },
+      "NOI-DND-10|9|0": {
+        "avg_speed": 35.12,
+        "avg_score": 72.11
+      },
+      "NOI-DND-10|9|1": {
+        "avg_speed": 68.89,
+        "avg_score": 15.13
+      },
+      "NOI-DND-10|10|0": {
+        "avg_speed": 32.34,
+        "avg_score": 75.77
+      },
+      "NOI-DND-10|10|1": {
+        "avg_speed": 64.22,
+        "avg_score": 23.22
+      },
+      "NOI-DND-10|11|0": {
+        "avg_speed": 52.06,
+        "avg_score": 44.45
+      },
+      "NOI-DND-10|11|1": {
+        "avg_speed": 59.33,
+        "avg_score": 31.99
+      },
+      "NOI-DND-10|12|0": {
+        "avg_speed": 57.84,
+        "avg_score": 34.14
+      },
+      "NOI-DND-10|12|1": {
+        "avg_speed": 52.62,
+        "avg_score": 42.9
+      },
+      "NOI-DND-10|13|0": {
+        "avg_speed": 55.42,
+        "avg_score": 38.85
+      },
+      "NOI-DND-10|13|1": {
+        "avg_speed": 47.84,
+        "avg_score": 51.14
+      },
+      "NOI-DND-10|14|0": {
+        "avg_speed": 56.58,
+        "avg_score": 36.64
+      },
+      "NOI-DND-10|14|1": {
+        "avg_speed": 45.27,
+        "avg_score": 56.39
+      },
+      "NOI-DND-10|15|0": {
+        "avg_speed": 57.64,
+        "avg_score": 34.5
+      },
+      "NOI-DND-10|15|1": {
+        "avg_speed": 48.42,
+        "avg_score": 50.05
+      },
+      "NOI-DND-10|16|0": {
+        "avg_speed": 59.04,
+        "avg_score": 32.44
+      },
+      "NOI-DND-10|16|1": {
+        "avg_speed": 54.78,
+        "avg_score": 40.56
+      },
+      "NOI-DND-10|17|0": {
+        "avg_speed": 48.4,
+        "avg_score": 50.95
+      },
+      "NOI-DND-10|17|1": {
+        "avg_speed": 53.74,
+        "avg_score": 42.41
+      },
+      "NOI-DND-10|18|0": {
+        "avg_speed": 28.67,
+        "avg_score": 81.49
+      },
+      "NOI-DND-10|18|1": {
+        "avg_speed": 43.42,
+        "avg_score": 59.3
+      },
+      "NOI-DND-10|19|0": {
+        "avg_speed": 27.2,
+        "avg_score": 83.7
+      },
+      "NOI-DND-10|19|1": {
+        "avg_speed": 39.46,
+        "avg_score": 64.35
+      },
+      "NOI-DND-10|20|0": {
+        "avg_speed": 38.91,
+        "avg_score": 65.92
+      },
+      "NOI-DND-10|20|1": {
+        "avg_speed": 41.08,
+        "avg_score": 61.97
+      },
+      "NOI-DND-10|21|0": {
+        "avg_speed": 55.52,
+        "avg_score": 38.18
+      },
+      "NOI-DND-10|21|1": {
+        "avg_speed": 50.5,
+        "avg_score": 46.69
+      },
+      "NOI-DND-10|22|0": {
+        "avg_speed": 64.25,
+        "avg_score": 23.23
+      },
+      "NOI-DND-10|22|1": {
+        "avg_speed": 60.72,
+        "avg_score": 30.81
+      },
+      "NOI-DND-10|23|0": {
+        "avg_speed": 68.81,
+        "avg_score": 13.48
+      },
+      "NOI-DND-10|23|1": {
+        "avg_speed": 66.87,
+        "avg_score": 17.65
+      },
+      "NOI-S18-11|0|0": {
+        "avg_speed": 52.92,
+        "avg_score": 11.48
+      },
+      "NOI-S18-11|0|1": {
+        "avg_speed": 53.51,
+        "avg_score": 10.64
+      },
+      "NOI-S18-11|1|0": {
+        "avg_speed": 53.09,
+        "avg_score": 11.75
+      },
+      "NOI-S18-11|1|1": {
+        "avg_speed": 53.63,
+        "avg_score": 9.65
+      },
+      "NOI-S18-11|2|0": {
+        "avg_speed": 53.15,
+        "avg_score": 11.16
+      },
+      "NOI-S18-11|2|1": {
+        "avg_speed": 52.11,
+        "avg_score": 11.17
+      },
+      "NOI-S18-11|3|0": {
+        "avg_speed": 52.38,
+        "avg_score": 12.78
+      },
+      "NOI-S18-11|3|1": {
+        "avg_speed": 53.48,
+        "avg_score": 10.49
+      },
+      "NOI-S18-11|4|0": {
+        "avg_speed": 52.55,
+        "avg_score": 10.85
+      },
+      "NOI-S18-11|4|1": {
+        "avg_speed": 53.03,
+        "avg_score": 10.02
+      },
+      "NOI-S18-11|5|0": {
+        "avg_speed": 52.53,
+        "avg_score": 11.46
+      },
+      "NOI-S18-11|5|1": {
+        "avg_speed": 52.98,
+        "avg_score": 10.31
+      },
+      "NOI-S18-11|6|0": {
+        "avg_speed": 51.24,
+        "avg_score": 15.89
+      },
+      "NOI-S18-11|6|1": {
+        "avg_speed": 52.99,
+        "avg_score": 11.16
+      },
+      "NOI-S18-11|7|0": {
+        "avg_speed": 47.62,
+        "avg_score": 25.29
+      },
+      "NOI-S18-11|7|1": {
+        "avg_speed": 51.99,
+        "avg_score": 12.76
+      },
+      "NOI-S18-11|8|0": {
+        "avg_speed": 37.35,
+        "avg_score": 48.78
+      },
+      "NOI-S18-11|8|1": {
+        "avg_speed": 50.95,
+        "avg_score": 17.29
+      },
+      "NOI-S18-11|9|0": {
+        "avg_speed": 27.16,
+        "avg_score": 68.91
+      },
+      "NOI-S18-11|9|1": {
+        "avg_speed": 48.34,
+        "avg_score": 20.0
+      },
+      "NOI-S18-11|10|0": {
+        "avg_speed": 27.25,
+        "avg_score": 70.45
+      },
+      "NOI-S18-11|10|1": {
+        "avg_speed": 46.33,
+        "avg_score": 27.95
+      },
+      "NOI-S18-11|11|0": {
+        "avg_speed": 37.33,
+        "avg_score": 48.25
+      },
+      "NOI-S18-11|11|1": {
+        "avg_speed": 40.51,
+        "avg_score": 40.45
+      },
+      "NOI-S18-11|12|0": {
+        "avg_speed": 42.42,
+        "avg_score": 34.37
+      },
+      "NOI-S18-11|12|1": {
+        "avg_speed": 37.01,
+        "avg_score": 49.55
+      },
+      "NOI-S18-11|13|0": {
+        "avg_speed": 41.36,
+        "avg_score": 39.65
+      },
+      "NOI-S18-11|13|1": {
+        "avg_speed": 31.38,
+        "avg_score": 60.86
+      },
+      "NOI-S18-11|14|0": {
+        "avg_speed": 40.48,
+        "avg_score": 40.57
+      },
+      "NOI-S18-11|14|1": {
+        "avg_speed": 29.25,
+        "avg_score": 63.99
+      },
+      "NOI-S18-11|15|0": {
+        "avg_speed": 43.19,
+        "avg_score": 35.42
+      },
+      "NOI-S18-11|15|1": {
+        "avg_speed": 30.44,
+        "avg_score": 62.96
+      },
+      "NOI-S18-11|16|0": {
+        "avg_speed": 44.09,
+        "avg_score": 33.68
+      },
+      "NOI-S18-11|16|1": {
+        "avg_speed": 37.23,
+        "avg_score": 50.14
+      },
+      "NOI-S18-11|17|0": {
+        "avg_speed": 35.31,
+        "avg_score": 52.48
+      },
+      "NOI-S18-11|17|1": {
+        "avg_speed": 36.99,
+        "avg_score": 47.58
+      },
+      "NOI-S18-11|18|0": {
+        "avg_speed": 25.6,
+        "avg_score": 74.13
+      },
+      "NOI-S18-11|18|1": {
+        "avg_speed": 28.93,
+        "avg_score": 66.18
+      },
+      "NOI-S18-11|19|0": {
+        "avg_speed": 22.45,
+        "avg_score": 79.8
+      },
+      "NOI-S18-11|19|1": {
+        "avg_speed": 24.7,
+        "avg_score": 75.92
+      },
+      "NOI-S18-11|20|0": {
+        "avg_speed": 30.57,
+        "avg_score": 63.51
+      },
+      "NOI-S18-11|20|1": {
+        "avg_speed": 25.65,
+        "avg_score": 73.5
+      },
+      "NOI-S18-11|21|0": {
+        "avg_speed": 41.07,
+        "avg_score": 40.24
+      },
+      "NOI-S18-11|21|1": {
+        "avg_speed": 33.01,
+        "avg_score": 57.4
+      },
+      "NOI-S18-11|22|0": {
+        "avg_speed": 48.25,
+        "avg_score": 23.44
+      },
+      "NOI-S18-11|22|1": {
+        "avg_speed": 41.57,
+        "avg_score": 38.29
+      },
+      "NOI-S18-11|23|0": {
+        "avg_speed": 51.43,
+        "avg_score": 14.19
+      },
+      "NOI-S18-11|23|1": {
+        "avg_speed": 49.15,
+        "avg_score": 21.3
+      }
+    },
+    "by_segment": {
+      "DEL-AIIMS-04": {
+        "avg_speed": 41.63,
+        "avg_score": 37.58,
+        "std_score": 24.53,
+        "lat": 28.5672,
+        "lng": 77.21,
+        "road_type": "ring_road",
+        "lanes": 6.0,
+        "speed_limit_kmh": 60.0
+      },
+      "DEL-AK-12": {
+        "avg_speed": 51.27,
+        "avg_score": 32.39,
+        "std_score": 20.96,
+        "lat": 28.6127,
+        "lng": 77.2773,
+        "road_type": "expressway",
+        "lanes": 8.0,
+        "speed_limit_kmh": 70.0
+      },
+      "DEL-ASH-05": {
+        "avg_speed": 39.62,
+        "avg_score": 41.82,
+        "std_score": 27.5,
+        "lat": 28.5718,
+        "lng": 77.2591,
+        "road_type": "ring_road",
+        "lanes": 6.0,
+        "speed_limit_kmh": 60.0
+      },
+      "DEL-AV-07": {
+        "avg_speed": 33.94,
+        "avg_score": 39.31,
+        "std_score": 25.6,
+        "lat": 28.6469,
+        "lng": 77.316,
+        "road_type": "arterial",
+        "lanes": 6.0,
+        "speed_limit_kmh": 50.0
+      },
+      "DEL-CP-01": {
+        "avg_speed": 34.61,
+        "avg_score": 37.57,
+        "std_score": 24.46,
+        "lat": 28.6315,
+        "lng": 77.2167,
+        "road_type": "arterial",
+        "lanes": 4.0,
+        "speed_limit_kmh": 50.0
+      },
+      "DEL-DK-03": {
+        "avg_speed": 49.04,
+        "avg_score": 36.62,
+        "std_score": 23.82,
+        "lat": 28.5919,
+        "lng": 77.1617,
+        "road_type": "ring_road",
+        "lanes": 8.0,
+        "speed_limit_kmh": 70.0
+      },
+      "DEL-DWK-17": {
+        "avg_speed": 35.47,
+        "avg_score": 35.39,
+        "std_score": 23.0,
+        "lat": 28.6193,
+        "lng": 77.0332,
+        "road_type": "arterial",
+        "lanes": 4.0,
+        "speed_limit_kmh": 50.0
+      },
+      "DEL-GHZ-20": {
+        "avg_speed": 58.8,
+        "avg_score": 31.84,
+        "std_score": 20.81,
+        "lat": 28.6275,
+        "lng": 77.334,
+        "road_type": "expressway",
+        "lanes": 10.0,
+        "speed_limit_kmh": 80.0
+      },
+      "DEL-ITO-02": {
+        "avg_speed": 32.91,
+        "avg_score": 42.01,
+        "std_score": 28.23,
+        "lat": 28.6289,
+        "lng": 77.2414,
+        "road_type": "arterial",
+        "lanes": 6.0,
+        "speed_limit_kmh": 50.0
+      },
+      "DEL-KB-15": {
+        "avg_speed": 30.63,
+        "avg_score": 39.08,
+        "std_score": 25.49,
+        "lat": 28.6442,
+        "lng": 77.1886,
+        "road_type": "sub_arterial",
+        "lanes": 4.0,
+        "speed_limit_kmh": 45.0
+      },
+      "DEL-KG-06": {
+        "avg_speed": 42.03,
+        "avg_score": 36.62,
+        "std_score": 24.0,
+        "lat": 28.6675,
+        "lng": 77.2282,
+        "road_type": "ring_road",
+        "lanes": 6.0,
+        "speed_limit_kmh": 60.0
+      },
+      "DEL-MAH-13": {
+        "avg_speed": 48.84,
+        "avg_score": 36.94,
+        "std_score": 24.19,
+        "lat": 28.5476,
+        "lng": 77.119,
+        "road_type": "expressway",
+        "lanes": 8.0,
+        "speed_limit_kmh": 70.0
+      },
+      "DEL-MOO-14": {
+        "avg_speed": 41.84,
+        "avg_score": 37.07,
+        "std_score": 24.39,
+        "lat": 28.5641,
+        "lng": 77.2342,
+        "road_type": "ring_road",
+        "lanes": 6.0,
+        "speed_limit_kmh": 60.0
+      },
+      "DEL-PB-16": {
+        "avg_speed": 41.4,
+        "avg_score": 37.96,
+        "std_score": 24.83,
+        "lat": 28.6686,
+        "lng": 77.1292,
+        "road_type": "ring_road",
+        "lanes": 6.0,
+        "speed_limit_kmh": 60.0
+      },
+      "DEL-ROH-18": {
+        "avg_speed": 44.59,
+        "avg_score": 30.66,
+        "std_score": 19.93,
+        "lat": 28.7383,
+        "lng": 77.1394,
+        "road_type": "ring_road",
+        "lanes": 6.0,
+        "speed_limit_kmh": 60.0
+      },
+      "FBD-BAD-19": {
+        "avg_speed": 49.2,
+        "avg_score": 36.18,
+        "std_score": 23.76,
+        "lat": 28.4931,
+        "lng": 77.3029,
+        "road_type": "expressway",
+        "lanes": 6.0,
+        "speed_limit_kmh": 70.0
+      },
+      "GGN-CC-08": {
+        "avg_speed": 54.97,
+        "avg_score": 38.26,
+        "std_score": 25.38,
+        "lat": 28.495,
+        "lng": 77.0895,
+        "road_type": "expressway",
+        "lanes": 8.0,
+        "speed_limit_kmh": 80.0
+      },
+      "GGN-RC-09": {
+        "avg_speed": 58.12,
+        "avg_score": 33.04,
+        "std_score": 21.48,
+        "lat": 28.4472,
+        "lng": 77.0326,
+        "road_type": "expressway",
+        "lanes": 8.0,
+        "speed_limit_kmh": 80.0
+      },
+      "NOI-DND-10": {
+        "avg_speed": 57.1,
+        "avg_score": 34.7,
+        "std_score": 23.61,
+        "lat": 28.5735,
+        "lng": 77.3025,
+        "road_type": "expressway",
+        "lanes": 8.0,
+        "speed_limit_kmh": 80.0
+      },
+      "NOI-S18-11": {
+        "avg_speed": 42.17,
+        "avg_score": 36.37,
+        "std_score": 23.43,
+        "lat": 28.5708,
+        "lng": 77.3261,
+        "road_type": "arterial",
+        "lanes": 6.0,
+        "speed_limit_kmh": 60.0
+      }
+    }
+  },
+  "feature_columns": [
+    "latitude",
+    "longitude",
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "month",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "is_peak_hour",
+    "road_type_encoded",
+    "lanes",
+    "speed_limit_kmh",
+    "weather_severity",
+    "has_incident",
+    "dist_from_cp_km",
+    "historical_avg_speed",
+    "historical_congestion_score"
+  ]
+}
